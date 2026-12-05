@@ -1,10 +1,10 @@
 {
   "status": "partial",
-  "started_at": "2026-12-05T02:53:19.283Z",
-  "finished_at": "2026-12-05T02:54:12.639Z",
+  "started_at": "2026-12-05T11:52:09.563Z",
+  "finished_at": "2026-12-05T11:53:07.455Z",
   "count": 6280,
   "added": 0,
-  "message": "歷史 2024-01 媒體: ECONNRESET\n歷史 2024-01 FB: ECONNRESET",
+  "message": "歷史 2024-01 影片: ECONNRESET\n歷史 2024-01 宣傳: ECONNRESET",
   "source": "政府電子採購網 + 台灣採購公報網",
   "backfill": {
     "version": 1,
@@ -14,6 +14,6 @@
     "done": false,
     "last_failed_month": "2024-01",
     "last_error": "2024-01 有 2/11 個關鍵字查詢失敗",
-    "updated_at": "2026-12-05T02:54:12.638Z"
+    "updated_at": "2026-12-05T11:53:07.454Z"
   }
 }

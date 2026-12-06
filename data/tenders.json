@@ -525,7 +525,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTQ1MzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:49:06.652Z"
+    "updated_at": "2026-12-06T20:27:47.411Z"
   },
   {
     "uid": "勞動部勞動力發展署雲嘉南分署|115-07-04-34",
@@ -4320,22 +4320,6 @@
     "updated_at": "2026-08-10T15:33:49.768Z"
   },
   {
-    "uid": "國營臺灣鐵路股份有限公司|L0515P1059W",
-    "case_no": "L0515P1059W",
-    "title": "基礎設施建設重置第1期計畫-萬華至南港站間隧道電力系統設備重置工程",
-    "publish_date": "2026-08-07",
-    "deadline": null,
-    "budget": 38437328,
-    "agency": "國營臺灣鐵路股份有限公司",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEyOTYyMTQ=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-08-10T15:33:49.770Z"
-  },
-  {
     "uid": "交通部觀光署北海岸及觀音山國家風景區管理處|115055",
     "case_no": "115055",
     "title": "淺水灣遊憩區及周邊自行車道興辦事業計畫與用地變更委託服務案",
@@ -7774,22 +7758,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzMDEyNDI=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-08-14T05:50:04.533Z"
-  },
-  {
-    "uid": "國營臺灣鐵路股份有限公司|L0515P2025W",
-    "case_no": "L0515P2025W",
-    "title": "高雄機廠潮州基地二期工程建設計畫-CL121-1標潮州機廠二期主體工程(二)",
-    "publish_date": "2026-08-13",
-    "deadline": null,
-    "budget": 2287231155,
-    "agency": "國營臺灣鐵路股份有限公司",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzMDAyNzU=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-08-13T15:34:33.977Z"
   },
   {
     "uid": "國營臺灣鐵路股份有限公司|L0515P1058S",
@@ -62208,22 +62176,6 @@
     "updated_at": "2026-11-17T03:49:09.194Z"
   },
   {
-    "uid": "環境部化學物質管理署|116DA002",
-    "case_no": "116DA002",
-    "title": "毒性及關注化學物質數位化圖資與申報管理應用計畫",
-    "publish_date": "2026-11-02",
-    "deadline": null,
-    "budget": 18500000,
-    "agency": "環境部化學物質管理署",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNjg4NDA=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-24T13:37:54.270Z"
-  },
-  {
     "uid": "國立傳統藝術中心|1154971",
     "case_no": "1154971",
     "title": "臺灣戲曲中心116年度節目宣傳影片製作案",
@@ -63069,7 +63021,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNzEwNDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.534Z"
+    "updated_at": "2026-12-06T20:27:13.996Z"
   },
   {
     "uid": "財團法人原住民族語言研究發展基金會|115M018",
@@ -63869,7 +63821,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNzkyMzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.410Z"
+    "updated_at": "2026-12-06T20:27:09.863Z"
   },
   {
     "uid": "雲林縣政府|1152E10090",
@@ -67972,7 +67924,7 @@
     "case_no": "B1151011",
     "title": "116年健康幣專案管理及行銷計畫",
     "publish_date": "2026-11-12",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 30000000,
     "agency": "衛生福利部國民健康署",
     "city": "中央／其他",
@@ -67981,7 +67933,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNjI1MTc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.308Z"
+    "updated_at": "2026-12-06T20:27:16.861Z"
   },
   {
     "uid": "國立傳統藝術中心|1152238",
@@ -68340,7 +68292,7 @@
     "case_no": "116-5-4",
     "title": "郵政會員行銷贈品電子券",
     "publish_date": "2026-11-12",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 4900000,
     "agency": "中華郵政股份有限公司",
     "city": "中央／其他",
@@ -68349,7 +68301,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNzMyMTc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.308Z"
+    "updated_at": "2026-12-06T20:27:16.861Z"
   },
   {
     "uid": "新竹縣政府|1155814356",
@@ -69872,22 +69824,6 @@
     "updated_at": "2026-11-15T06:23:33.984Z"
   },
   {
-    "uid": "臺北大眾捷運股份有限公司|C15A03505",
-    "case_no": "C15A03505",
-    "title": "逃生體驗營隧道口數位顯示設備(LED牆)優化租賃採購",
-    "publish_date": "2026-11-13",
-    "deadline": "2026-11-19",
-    "budget": 1920000,
-    "agency": "臺北大眾捷運股份有限公司",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODMyMzM=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-19T02:32:05.364Z"
-  },
-  {
     "uid": "農業部農村發展及水土保持署|1151016045BB",
     "case_no": "1151016045BB",
     "title": "馬太鞍溪堰塞湖重災區土地變更及取得專案管理計畫",
@@ -71085,7 +71021,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODYxNTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.534Z"
+    "updated_at": "2026-12-06T20:27:13.996Z"
   },
   {
     "uid": "臺南市政府社會局|1160056",
@@ -71508,7 +71444,7 @@
     "case_no": "1153101578",
     "title": "2027日本橫濱國際園藝博覽會庭園整體行銷廣宣活動招標案",
     "publish_date": "2026-11-16",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 26000000,
     "agency": "財團法人中華民國對外貿易發展協會",
     "city": "中央／其他",
@@ -71517,7 +71453,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNjgwMDI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.308Z"
+    "updated_at": "2026-12-06T20:27:16.861Z"
   },
   {
     "uid": "臺南市政府文化局|TC115C182-5",
@@ -71694,22 +71630,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzMzIxODA=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-18T00:56:47.963Z"
-  },
-  {
-    "uid": "屏東縣恆春鎮公所|D-261101",
-    "case_no": "D-261101",
-    "title": "屏東縣恆春鎮116年度數位監視系統租賃案（含養護管理)（開口契約）",
-    "publish_date": "2026-11-16",
-    "deadline": null,
-    "budget": 2000000,
-    "agency": "屏東縣恆春鎮公所",
-    "city": "屏東縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODU3ODU=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-26T03:32:04.530Z"
   },
   {
     "uid": "屏東縣政府|C1151113-1",
@@ -73517,7 +73437,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODY1Mzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.409Z"
+    "updated_at": "2026-12-06T20:27:09.862Z"
   },
   {
     "uid": "南投縣南投市漳興國民小學|115-03-56-006-F",
@@ -74813,7 +74733,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODk5NTQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.533Z"
+    "updated_at": "2026-12-06T20:27:13.996Z"
   },
   {
     "uid": "農業部農村發展及水土保持署臺東分署|116WS020",
@@ -77376,22 +77296,6 @@
     "updated_at": "2026-11-19T11:33:45.278Z"
   },
   {
-    "uid": "嘉義縣政府|115KA575",
-    "case_no": "115KA575",
-    "title": "嘉義縣政府檔案清查及屆期檔案銷毀作業委外承攬計畫",
-    "publish_date": "2026-11-19",
-    "deadline": null,
-    "budget": 1829000,
-    "agency": "嘉義縣政府",
-    "city": "嘉義縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTA3NDI=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-19T02:32:12.395Z"
-  },
-  {
     "uid": "彰化縣政府|115-073-059-344",
     "case_no": "115-073-059-344",
     "title": "彰化縣116年身心障礙者嚴重情緒行為正向支持計畫",
@@ -78128,22 +78032,6 @@
     "updated_at": "2026-11-30T08:12:02.447Z"
   },
   {
-    "uid": "新北市政府觀光旅遊局|1152215420",
-    "case_no": "1152215420",
-    "title": "116年青春山海線景觀巴士推廣案",
-    "publish_date": "2026-11-20",
-    "deadline": null,
-    "budget": 6030000,
-    "agency": "新北市政府觀光旅遊局",
-    "city": "新北市",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTIxNjU=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-01T15:59:58.471Z"
-  },
-  {
     "uid": "衛生福利部|M1607026",
     "case_no": "M1607026",
     "title": "116年度「中藥供應監控及處理計畫」",
@@ -78720,22 +78608,6 @@
     "updated_at": "2026-11-22T11:16:10.807Z"
   },
   {
-    "uid": "臺南市政府|115C0014",
-    "case_no": "115C0014",
-    "title": "116年度臺南市政府有線電視業務推廣及禮賓接送公務車租賃案",
-    "publish_date": "2026-11-20",
-    "deadline": "2026-11-26",
-    "budget": 720000,
-    "agency": "臺南市政府",
-    "city": "臺南市",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTI1MDg=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-26T03:32:07.411Z"
-  },
-  {
     "uid": "桃園市政府環境保護局|1150092907",
     "case_no": "1150092907",
     "title": "116年度噪音管制資訊管理系統功能維護計畫",
@@ -78868,7 +78740,7 @@
     "case_no": "1152243",
     "title": "116年傳統藝術接班人─傳統工藝推廣計畫 協力輔導團勞務採購案",
     "publish_date": "2026-11-20",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 4700000,
     "agency": "國立傳統藝術中心",
     "city": "中央／其他",
@@ -78877,7 +78749,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTMyMTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.533Z"
+    "updated_at": "2026-12-06T20:27:13.996Z"
   },
   {
     "uid": "臺中市政府文化局|115100",
@@ -79150,22 +79022,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTM3Mjc=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-12-01T15:59:58.471Z"
-  },
-  {
-    "uid": "宜蘭縣政府|CNSL115034",
-    "case_no": "CNSL115034",
-    "title": "宜蘭縣115年度原有住宅無障礙設施補助委託辦理推廣宣導評估案",
-    "publish_date": "2026-11-20",
-    "deadline": null,
-    "budget": 1210000,
-    "agency": "宜蘭縣政府",
-    "city": "宜蘭縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTM0OTg=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-02T15:04:58.060Z"
   },
   {
     "uid": "花蓮縣政府|SC1150024063",
@@ -79680,22 +79536,6 @@
     "updated_at": "2026-11-24T02:10:21.918Z"
   },
   {
-    "uid": "高雄榮民總醫院|LP16011",
-    "case_no": "LP16011",
-    "title": "數位攝影腦波監測儀1式",
-    "publish_date": "2026-11-20",
-    "deadline": null,
-    "budget": 2700000,
-    "agency": "高雄榮民總醫院",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTM5ODc=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-02T15:04:54.388Z"
-  },
-  {
     "uid": "數位發展部數位產業署|ADI-116111501",
     "case_no": "ADI-116111501",
     "title": "DIGITAL+數位創新補助平台計畫",
@@ -80030,22 +79870,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzMzgzODM=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-23T12:28:57.073Z"
-  },
-  {
-    "uid": "臺中市立龍井國民中學|115-06",
-    "case_no": "115-06",
-    "title": "115年度充實設施設備-IP多媒體校園資訊發布系統建置",
-    "publish_date": "2026-11-23",
-    "deadline": null,
-    "budget": 2500000,
-    "agency": "臺中市立龍井國民中學",
-    "city": "臺中市",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTQzMTg=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-02T15:04:54.323Z"
   },
   {
     "uid": "苗栗縣泰安鄉象鼻國民小學|115008",
@@ -80384,22 +80208,6 @@
     "updated_at": "2026-11-23T12:28:39.821Z"
   },
   {
-    "uid": "外交部|MOFA115193CX",
-    "case_no": "MOFA115193CX",
-    "title": "116年外交部移轉國家檔案整備計畫",
-    "publish_date": "2026-11-23",
-    "deadline": null,
-    "budget": 4083300,
-    "agency": "外交部",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTQ4Nzc=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-23T12:28:39.815Z"
-  },
-  {
     "uid": "彰化縣埔心鄉公所|1151110",
     "case_no": "1151110",
     "title": "116年來埔心找年味暨農特產品推廣行銷活動勞務採購",
@@ -80429,7 +80237,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTUzODc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.744Z"
+    "updated_at": "2026-12-06T20:27:11.221Z"
   },
   {
     "uid": "花蓮縣環境保護局|EPB1151110",
@@ -80452,7 +80260,7 @@
     "case_no": "MOHW116-FDA-B-113-000241",
     "title": "116年度「以藥物食品安全週報推廣食藥醫粧正確資訊之傳播分析計畫」",
     "publish_date": "2026-11-23",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 4837000,
     "agency": "衛生福利部食品藥物管理署",
     "city": "中央／其他",
@@ -80461,7 +80269,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTUxMjc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.532Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "衛生福利部食品藥物管理署|116TFDA-AC-116",
@@ -80612,7 +80420,7 @@
     "case_no": "115002",
     "title": "116年度八塊厝民俗藝術村廟宇親子館教育推廣系列活動",
     "publish_date": "2026-11-23",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 4000000,
     "agency": "財團法人大嵙崁文教基金會",
     "city": "中央／其他",
@@ -80621,7 +80429,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTQ0OTA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.532Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "嘉義市政府|115317",
@@ -80884,7 +80692,7 @@
     "case_no": "115-0410-2-070",
     "title": "116年度產品推廣中心勞務委外承攬一式",
     "publish_date": "2026-11-23",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 3078764,
     "agency": "臺灣菸酒股份有限公司善化啤酒廠",
     "city": "中央／其他",
@@ -80893,7 +80701,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTQ0NDM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.533Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "農業部農村發展及水土保持署臺北分署|116-13-01-002",
@@ -81261,7 +81069,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTU1MjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.409Z"
+    "updated_at": "2026-12-06T20:27:09.862Z"
   },
   {
     "uid": "中華郵政股份有限公司|116-5-7",
@@ -81284,7 +81092,7 @@
     "case_no": "A024-1151120-2",
     "title": "2027呷好道相報-小農行銷市集勞務採購案",
     "publish_date": "2026-11-23",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 3200000,
     "agency": "屏東縣政府",
     "city": "屏東縣",
@@ -81293,7 +81101,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTUzNjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.307Z"
+    "updated_at": "2026-12-06T20:27:16.860Z"
   },
   {
     "uid": "屏東縣高樹鄉公所|115A23",
@@ -81328,22 +81136,6 @@
     "updated_at": "2026-11-30T08:12:08.075Z"
   },
   {
-    "uid": "臺東縣政府|115302610551",
-    "case_no": "115302610551",
-    "title": "介達國小--115年度偏遠地區學校及非山非市學校（原住民學校）設施設備計畫校舍整修改善工程",
-    "publish_date": "2026-11-23",
-    "deadline": null,
-    "budget": 1788771,
-    "agency": "臺東縣政府",
-    "city": "臺東縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTUwMjc=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-23T12:28:39.814Z"
-  },
-  {
     "uid": "嘉義市政府警察局|1161004",
     "case_no": "1161004",
     "title": "本局116年度碰撞構圖數位分析系統軟硬體維護採購案",
@@ -81358,22 +81150,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzMzgzNDQ=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-24T23:52:54.232Z"
-  },
-  {
-    "uid": "立法院|1150800223",
-    "case_no": "1150800223",
-    "title": "立法院116年數位頭端系統維護案",
-    "publish_date": "2026-11-23",
-    "deadline": null,
-    "budget": 2910000,
-    "agency": "立法院",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTU1NDM=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-02T15:04:54.386Z"
   },
   {
     "uid": "國營臺灣鐵路股份有限公司|L0215P1147V",
@@ -81534,22 +81310,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzMzg5MjM=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-23T01:40:20.475Z"
-  },
-  {
-    "uid": "屏東縣琉球鄉公所|115000037",
-    "case_no": "115000037",
-    "title": "屏東縣琉球鄉丹娜絲颱風災後巨大破碎廠暨副資材暫存廠粉碎機改善計畫",
-    "publish_date": "2026-11-23",
-    "deadline": null,
-    "budget": 6302250,
-    "agency": "屏東縣琉球鄉公所",
-    "city": "屏東縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTUzNzg=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-23T12:28:39.808Z"
   },
   {
     "uid": "苗栗縣政府|115275",
@@ -81940,7 +81700,7 @@
     "case_no": "115099",
     "title": "「116年壽山動物園保育推廣活動暨行銷企劃執行」勞務採購案",
     "publish_date": "2026-11-24",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 3822000,
     "agency": "高雄市政府觀光局",
     "city": "高雄市",
@@ -81949,7 +81709,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTY1MDE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.531Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "客家委員會|115394061",
@@ -82516,7 +82276,7 @@
     "case_no": "115098",
     "title": "116年文化報報社群網站維運管理委託專業服務採購案",
     "publish_date": "2026-11-24",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 1200000,
     "agency": "臺中市政府文化局",
     "city": "臺中市",
@@ -82525,7 +82285,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTY3NjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.744Z"
+    "updated_at": "2026-12-06T20:27:11.220Z"
   },
   {
     "uid": "經濟部水利署|MOEAWRA1160291",
@@ -82932,7 +82692,7 @@
     "case_no": "NTCAM-116A-005",
     "title": "116年度藝術商店暨行銷推廣委託服務案",
     "publish_date": "2026-11-24",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 1796034,
     "agency": "新北市美術館",
     "city": "新北市",
@@ -82941,7 +82701,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTYxOTI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.531Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "臺北市立交響樂團|11601",
@@ -83012,7 +82772,7 @@
     "case_no": "TTB115092",
     "title": "116年臺中市全域觀光行銷宣傳案",
     "publish_date": "2026-11-24",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 5000000,
     "agency": "臺中市政府觀光旅遊局",
     "city": "臺中市",
@@ -83021,7 +82781,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTcwMjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:34.950Z"
+    "updated_at": "2026-12-06T20:27:15.511Z"
   },
   {
     "uid": "臺中市政府都市發展局|11511231989",
@@ -83038,22 +82798,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTcxNDQ=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-24T13:37:59.935Z"
-  },
-  {
-    "uid": "臺中市政府水利局|11511230270",
-    "case_no": "11511230270",
-    "title": "116年臺中市政府水利局推動文書檔案數位化計畫勞務採購",
-    "publish_date": "2026-11-24",
-    "deadline": null,
-    "budget": 1211655,
-    "agency": "臺中市政府水利局",
-    "city": "臺中市",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTcxNzM=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-01T15:59:54.253Z"
   },
   {
     "uid": "臺中市政府環境保護局|P1151123106",
@@ -83117,7 +82861,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTcyNDY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.531Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "交通部觀光署|115102721",
@@ -83508,7 +83252,7 @@
     "case_no": "1151119-2",
     "title": "桃園市政府社會局委託辦理116年度安心點及社會救助方案整合行銷計畫",
     "publish_date": "2026-11-24",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 2000000,
     "agency": "桃園市政府工務局",
     "city": "桃園市",
@@ -83517,7 +83261,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTYxODQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.307Z"
+    "updated_at": "2026-12-06T20:27:16.860Z"
   },
   {
     "uid": "臺南市文化資產管理處|115TMACH135S",
@@ -83709,7 +83453,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODc2ODg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.532Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "彰化縣溪湖鎮公所|115054",
@@ -84052,7 +83796,7 @@
     "case_no": "115269",
     "title": "「116年度扶植流行音樂暨文創產業推廣執行委託勞務採購案」",
     "publish_date": "2026-11-25",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 4010129,
     "agency": "高雄市政府文化局",
     "city": "高雄市",
@@ -84061,7 +83805,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg0MDQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.529Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "國家科學及技術委員會|115s-023",
@@ -84093,7 +83837,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg1Mzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.529Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "新北市政府文化局|115A-191",
@@ -84109,7 +83853,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTkyNTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.528Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "文化部|11511128",
@@ -84269,7 +84013,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTc5Nzg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.662Z"
+    "updated_at": "2026-12-06T20:27:12.559Z"
   },
   {
     "uid": "高雄市政府資訊處|115028",
@@ -84644,7 +84388,7 @@
     "case_no": "D116-5",
     "title": "116年阿里山咖啡產業推廣案",
     "publish_date": "2026-11-25",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 4500000,
     "agency": "交通部觀光署阿里山國家風景區管理處",
     "city": "中央／其他",
@@ -84653,7 +84397,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTgzMDI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.529Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "高雄市政府勞工局|115A032",
@@ -84733,7 +84477,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTczMjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.530Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "農業部農村發展及水土保持署|1151110061B",
@@ -85022,22 +84766,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg2NTE=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-30T08:12:06.518Z"
-  },
-  {
-    "uid": "南投縣風景區管理所|115240217E",
-    "case_no": "115240217E",
-    "title": "116年度清境高空觀景步道電子票務暨行銷管理委託服務案",
-    "publish_date": "2026-11-25",
-    "deadline": "2026-12-04",
-    "budget": 800000,
-    "agency": "南投縣風景區管理所",
-    "city": "南投縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTkxNDU=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-03T17:15:30.621Z"
   },
   {
     "uid": "經濟部水利署第六河川分署|A116025",
@@ -85373,7 +85101,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTgwMTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.530Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "雲林縣二崙鄉三和國民小學|A1151117",
@@ -85588,7 +85316,7 @@
     "case_no": "S115038",
     "title": "東九區推廣活動暨旗糖農創園區行銷案",
     "publish_date": "2026-11-25",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 3600000,
     "agency": "高雄市政府都市發展局",
     "city": "高雄市",
@@ -85597,7 +85325,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTc4MDk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.530Z"
+    "updated_at": "2026-12-06T20:27:13.995Z"
   },
   {
     "uid": "南投縣信義鄉東埔國民小學|115-003-A",
@@ -85805,7 +85533,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg2NTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.528Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "宜蘭縣政府警察局|EP1151117C",
@@ -85822,22 +85550,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTY1NjQ=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-30T00:07:20.069Z"
-  },
-  {
-    "uid": "嶺東科技大學|115-7729",
-    "case_no": "115-7729",
-    "title": "單相數位式計費電表等改善節能措施設備一批",
-    "publish_date": "2026-11-25",
-    "deadline": null,
-    "budget": 4037000,
-    "agency": "嶺東科技大學",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTgxMjY=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-02T15:04:54.382Z"
   },
   {
     "uid": "新竹市環境保護局|11503093",
@@ -85885,7 +85597,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg2MDg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.528Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "嘉義縣政府|115HL546",
@@ -86125,14 +85837,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTkxNzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.053Z"
+    "updated_at": "2026-12-06T20:27:12.559Z"
   },
   {
     "uid": "臺中市政府新聞局|202611250961",
     "case_no": "202611250961",
     "title": "「2027年委託刊登市政行銷報紙廣告」採購案",
     "publish_date": "2026-11-26",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 1500000,
     "agency": "臺中市政府新聞局",
     "city": "臺中市",
@@ -86141,7 +85853,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDExOTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.303Z"
+    "updated_at": "2026-12-06T20:27:16.858Z"
   },
   {
     "uid": "臺南國家美術館籌備處|115-01-21",
@@ -86692,7 +86404,7 @@
     "case_no": "D116-4",
     "title": "116年阿里山四季茶旅體驗升級暨主題推廣案",
     "publish_date": "2026-11-26",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 8004150,
     "agency": "交通部觀光署阿里山國家風景區管理處",
     "city": "中央／其他",
@@ -86701,14 +86413,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDA1NjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.527Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "交通部觀光署阿里山國家風景區管理處|D116-3",
     "case_no": "D116-3",
     "title": "116年阿里山產業參展推廣案",
     "publish_date": "2026-11-26",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 8871818,
     "agency": "交通部觀光署阿里山國家風景區管理處",
     "city": "中央／其他",
@@ -86717,7 +86429,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTkzOTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.527Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "屏東縣政府衛生局|116-07",
@@ -86973,7 +86685,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg5MTQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.305Z"
+    "updated_at": "2026-12-06T20:27:16.859Z"
   },
   {
     "uid": "彰化縣環境保護局|1150075000",
@@ -87069,7 +86781,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDA3MjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.526Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "衛生福利部澎湖醫院|PNGH2026031",
@@ -87149,7 +86861,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDAzOTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.304Z"
+    "updated_at": "2026-12-06T20:27:16.858Z"
   },
   {
     "uid": "雲林縣政府|1152E10051",
@@ -87373,7 +87085,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDAxNzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.527Z"
+    "updated_at": "2026-12-06T20:27:13.994Z"
   },
   {
     "uid": "經濟部產業園區管理局|11621410",
@@ -87460,7 +87172,7 @@
     "case_no": "Z1160001",
     "title": "116年閩東節慶馬祖擺暝文化祭行銷策劃執行計畫案",
     "publish_date": "2026-11-26",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 3600000,
     "agency": "連江縣政府",
     "city": "連江縣",
@@ -87469,30 +87181,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDEyNTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.303Z"
-  },
-  {
-    "uid": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心|1151125",
-    "case_no": "1151125",
-    "title": "116年數位網路創意行銷班數位印刷機教學實習設備採購案",
-    "publish_date": "2026-11-26",
-    "deadline": null,
-    "budget": 523000,
-    "agency": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTcyNjc=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-01T15:59:54.250Z"
+    "updated_at": "2026-12-06T20:27:16.857Z"
   },
   {
     "uid": "交通部觀光署|115111111",
     "case_no": "115111111",
     "title": "2027臺灣觀光社群媒體營運暨旅遊推廣行銷案",
     "publish_date": "2026-11-26",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 6341615,
     "agency": "交通部觀光署",
     "city": "中央／其他",
@@ -87501,7 +87197,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDA5NTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.409Z"
+    "updated_at": "2026-12-06T20:27:09.862Z"
   },
   {
     "uid": "國立中興大學|NT-115020",
@@ -87789,7 +87485,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDEwNDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.304Z"
+    "updated_at": "2026-12-06T20:27:16.858Z"
   },
   {
     "uid": "苗栗縣政府|115149f",
@@ -87885,7 +87581,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDA4ODM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:34.950Z"
+    "updated_at": "2026-12-06T20:27:15.511Z"
   },
   {
     "uid": "海洋委員會海洋保育署|116-E-11",
@@ -88477,7 +88173,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDMwMjc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.524Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "新北市政府文化局|115A-193",
@@ -88493,7 +88189,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDMxMDY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.524Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "國家人權博物館|11570Z",
@@ -88580,7 +88276,7 @@
     "case_no": "2026PHTVL",
     "title": "「澎湖跳島．嶼海時光慢旅行」低碳觀光及海洋文化體驗推廣委託專業服務案",
     "publish_date": "2026-11-27",
-    "deadline": "2026-11-23",
+    "deadline": "2026-12-07",
     "budget": 3500000,
     "agency": "澎湖縣政府",
     "city": "澎湖縣",
@@ -88589,7 +88285,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg5NTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.526Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "桃園市立平鎮高級中等學校|115-40",
@@ -88612,7 +88308,7 @@
     "case_no": "11514530560",
     "title": "「Graykey Lite及AXIOM Premier或同等品以上之數位鑑識工具」採購案",
     "publish_date": "2026-11-27",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 12570000,
     "agency": "法務部調查局",
     "city": "中央／其他",
@@ -88621,7 +88317,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDI0NTM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.655Z"
+    "updated_at": "2026-12-06T20:27:11.054Z"
   },
   {
     "uid": "彰化縣社頭鄉公所|11566",
@@ -88669,7 +88365,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDEzNzg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.525Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "臺北市立松山高級商業家事職業學校|115C015",
@@ -88701,7 +88397,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDI1NzA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.525Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "花蓮縣立豐濱國民中學|FBJH1150004237",
@@ -88788,7 +88484,7 @@
     "case_no": "115020",
     "title": "115年度科技安全網監視系統數位化建置案",
     "publish_date": "2026-11-27",
-    "deadline": "2026-11-16",
+    "deadline": "2026-12-07",
     "budget": 44867927,
     "agency": "法務部矯正署臺中看守所",
     "city": "中央／其他",
@@ -88797,7 +88493,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDE3MDE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.657Z"
+    "updated_at": "2026-12-06T20:27:11.055Z"
   },
   {
     "uid": "高雄市政府工務局公園處|11601CA007",
@@ -88861,7 +88557,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDE5NDQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.656Z"
+    "updated_at": "2026-12-06T20:27:11.055Z"
   },
   {
     "uid": "宜蘭縣羅東鎮公正國民小學|20261126",
@@ -88980,7 +88676,7 @@
     "case_no": "116A004",
     "title": "116年文創推廣行政委託專業服務",
     "publish_date": "2026-11-27",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 5408557,
     "agency": "臺北市政府文化局",
     "city": "臺北市",
@@ -88989,7 +88685,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM0NTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.523Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "勞動部勞動力發展署桃竹苗分署|116Y042",
@@ -89021,7 +88717,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDE5MTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.656Z"
+    "updated_at": "2026-12-06T20:27:11.055Z"
   },
   {
     "uid": "內政部國土管理署|115A-090",
@@ -89108,7 +88804,7 @@
     "case_no": "1163007",
     "title": "116年度「臺北市鐵觀音包種茶研發推廣中心服務管理案」",
     "publish_date": "2026-11-27",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 3329500,
     "agency": "臺北市政府產業發展局",
     "city": "臺北市",
@@ -89117,7 +88813,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDIyOTM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.525Z"
+    "updated_at": "2026-12-06T20:27:13.993Z"
   },
   {
     "uid": "彰化縣政府|116-094-015-325",
@@ -89565,7 +89261,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM1MDk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.743Z"
+    "updated_at": "2026-12-06T20:27:11.220Z"
   },
   {
     "uid": "桃園市政府工務局|1151126-2",
@@ -89581,7 +89277,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM0Mzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.407Z"
+    "updated_at": "2026-12-06T20:27:09.861Z"
   },
   {
     "uid": "桃園市政府海岸及資源循環工程處|1150014922",
@@ -89645,7 +89341,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDMyNzg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.523Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "高雄市政府農業局|CR11511",
@@ -89677,7 +89373,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDEwNDk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.744Z"
+    "updated_at": "2026-12-06T20:27:11.220Z"
   },
   {
     "uid": "嘉義縣政府|115GH604",
@@ -89933,7 +89629,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDE1MDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.657Z"
+    "updated_at": "2026-12-06T20:27:11.055Z"
   },
   {
     "uid": "農業部林業及自然保育署|FANCAA-1150222",
@@ -89966,22 +89662,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODc5MzU=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-11-29T07:20:22.572Z"
-  },
-  {
-    "uid": "高雄市政府水利局|B1151162",
-    "case_no": "B1151162",
-    "title": "青埔溝水環境計畫",
-    "publish_date": "2026-11-27",
-    "deadline": null,
-    "budget": 41165000,
-    "agency": "高雄市政府水利局",
-    "city": "高雄市",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM1NTY=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-11-29T07:20:22.569Z"
   },
   {
     "uid": "屏東縣政府|C1151127-1",
@@ -90125,7 +89805,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDIxMTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.656Z"
+    "updated_at": "2026-12-06T20:27:11.055Z"
   },
   {
     "uid": "南投縣水里鄉郡坑國民小學|115-03-152-001-A",
@@ -90205,7 +89885,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg3ODU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.110Z"
+    "updated_at": "2026-12-06T20:27:12.548Z"
   },
   {
     "uid": "臺北市稅捐稽徵處|1150122012",
@@ -90237,7 +89917,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDIxOTI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.408Z"
+    "updated_at": "2026-12-06T20:27:09.862Z"
   },
   {
     "uid": "教育部|1154103756",
@@ -90285,7 +89965,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDA4NTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.110Z"
+    "updated_at": "2026-12-06T20:27:12.548Z"
   },
   {
     "uid": "雲林縣政府|1152E10098",
@@ -90301,14 +89981,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDMxODg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.524Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "新北市立海山高級中學|115-311",
     "case_no": "115-311",
     "title": "新北巿立海山高級中學115年圖書館數位教學設備增置採購案",
     "publish_date": "2026-11-27",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 2000000,
     "agency": "新北市立海山高級中學",
     "city": "新北市",
@@ -90317,7 +89997,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDIzNDQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.655Z"
+    "updated_at": "2026-12-06T20:27:11.055Z"
   },
   {
     "uid": "新北市立蘆洲國民中學|115033",
@@ -90484,7 +90164,7 @@
     "case_no": "115400230730",
     "title": "臺東縣衛生局--116年度菸害防制暨保健綜合業務宣導行銷",
     "publish_date": "2026-11-27",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 2500000,
     "agency": "臺東縣政府",
     "city": "臺東縣",
@@ -90493,7 +90173,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDIyNzY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.303Z"
+    "updated_at": "2026-12-06T20:27:16.857Z"
   },
   {
     "uid": "臺南市安平區西門實驗小學|Simen-Sailboat3",
@@ -90525,7 +90205,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM0NDk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.654Z"
+    "updated_at": "2026-12-06T20:27:11.054Z"
   },
   {
     "uid": "國防部海軍司令部|PJ15017P390",
@@ -90589,7 +90269,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ2Njc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.742Z"
+    "updated_at": "2026-12-06T20:27:11.220Z"
   },
   {
     "uid": "衛生福利部疾病管制署|KA115115",
@@ -90637,7 +90317,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM1OTE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.522Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "新北市政府文化局|115A-194",
@@ -90653,7 +90333,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ0NzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.519Z"
+    "updated_at": "2026-12-06T20:27:13.991Z"
   },
   {
     "uid": "文化部文化資產局|11511271",
@@ -90717,7 +90397,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ3MjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.741Z"
+    "updated_at": "2026-12-06T20:27:11.219Z"
   },
   {
     "uid": "臺灣銀行股份有限公司|133-115-A113",
@@ -90781,7 +90461,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQwNDg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.521Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "新竹市政府|1150158-1",
@@ -90893,7 +90573,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ1OTM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.651Z"
+    "updated_at": "2026-12-06T20:27:11.053Z"
   },
   {
     "uid": "臺中市政府觀光旅遊局|TTB115089",
@@ -90957,7 +90637,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODgwNzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.654Z"
+    "updated_at": "2026-12-06T20:27:11.054Z"
   },
   {
     "uid": "天主教聖功學校財團法人臺南市天主教聖功女子高級中學|20261112-001",
@@ -91005,7 +90685,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM4Nzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.521Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "環境部資源循環署|116CA014",
@@ -91069,14 +90749,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM4NDg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.406Z"
+    "updated_at": "2026-12-06T20:27:09.861Z"
   },
   {
     "uid": "南投縣政府|116-07-06-001E",
     "case_no": "116-07-06-001E",
     "title": "116年社群媒體FB粉絲專頁及LINE官方帳號維運推廣",
     "publish_date": "2026-11-30",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 1470000,
     "agency": "南投縣政府",
     "city": "南投縣",
@@ -91085,7 +90765,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM3ODA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.407Z"
+    "updated_at": "2026-12-06T20:27:09.861Z"
   },
   {
     "uid": "金門縣環境保護局|KMEE11601",
@@ -91133,7 +90813,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM5MDY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.654Z"
+    "updated_at": "2026-12-06T20:27:11.054Z"
   },
   {
     "uid": "衛生福利部|M1607137",
@@ -91213,7 +90893,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM5MjA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.653Z"
+    "updated_at": "2026-12-06T20:27:11.054Z"
   },
   {
     "uid": "衛生福利部食品藥物管理署|116TFDA-FS-308",
@@ -91316,7 +90996,7 @@
     "case_no": "11568T",
     "title": "116年度加強新媒體農業傳播計畫",
     "publish_date": "2026-11-30",
-    "deadline": "2026-11-24",
+    "deadline": "2026-12-07",
     "budget": 4000000,
     "agency": "農業部",
     "city": "中央／其他",
@@ -91325,7 +91005,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQxMTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.406Z"
+    "updated_at": "2026-12-06T20:27:09.861Z"
   },
   {
     "uid": "福建金門地方檢察署|KMC11504",
@@ -91405,7 +91085,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ1NTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.519Z"
+    "updated_at": "2026-12-06T20:27:13.991Z"
   },
   {
     "uid": "經濟部水利署第五河川分署|116-W-05-03-0-000-00-8",
@@ -91469,7 +91149,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQyOTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.652Z"
+    "updated_at": "2026-12-06T20:27:11.053Z"
   },
   {
     "uid": "南投縣政府|1160805010E",
@@ -91485,7 +91165,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQyOTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.652Z"
+    "updated_at": "2026-12-06T20:27:11.053Z"
   },
   {
     "uid": "苗栗縣政府|115283",
@@ -91565,7 +91245,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQwNjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.520Z"
+    "updated_at": "2026-12-06T20:27:13.991Z"
   },
   {
     "uid": "宜蘭縣政府|LASL116005",
@@ -91693,7 +91373,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ3NzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.519Z"
+    "updated_at": "2026-12-06T20:27:13.991Z"
   },
   {
     "uid": "彰化縣政府|116-094-004-325",
@@ -91725,7 +91405,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQwNjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.653Z"
+    "updated_at": "2026-12-06T20:27:11.054Z"
   },
   {
     "uid": "運動部|116-02-025",
@@ -91773,7 +91453,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQzMjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.652Z"
+    "updated_at": "2026-12-06T20:27:11.053Z"
   },
   {
     "uid": "高雄市政府環境保護局環境管理處|116A007",
@@ -91805,7 +91485,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM3MDA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.522Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "連江縣環境資源局|116GGWP01",
@@ -91885,7 +91565,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQzOTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.742Z"
+    "updated_at": "2026-12-06T20:27:11.220Z"
   },
   {
     "uid": "嘉義市政府環境保護局|11511110",
@@ -91965,7 +91645,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQwNTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.302Z"
+    "updated_at": "2026-12-06T20:27:16.857Z"
   },
   {
     "uid": "臺東縣政府|115180230678",
@@ -92029,7 +91709,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTM5ODU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.523Z"
+    "updated_at": "2026-12-06T20:27:13.992Z"
   },
   {
     "uid": "外交部|MOFA115223CE",
@@ -92045,14 +91725,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTQwMjg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.109Z"
+    "updated_at": "2026-12-06T20:27:12.548Z"
   },
   {
     "uid": "交通部觀光署|115111702",
     "case_no": "115111702",
     "title": "2027台灣燈會主燈及燈會宣傳之多媒體影片製作案",
     "publish_date": "2026-11-30",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 900000,
     "agency": "交通部觀光署",
     "city": "中央／其他",
@@ -92061,7 +91741,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQzNDM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.405Z"
+    "updated_at": "2026-12-06T20:27:09.861Z"
   },
   {
     "uid": "新北市立土城國民中學|115C025",
@@ -92109,7 +91789,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ5MDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.650Z"
+    "updated_at": "2026-12-06T20:27:11.053Z"
   },
   {
     "uid": "台灣電力股份有限公司核能火力發電工程處中部施工處|6761500018",
@@ -92669,7 +92349,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQxMjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.653Z"
+    "updated_at": "2026-12-06T20:27:11.054Z"
   },
   {
     "uid": "農業部林業及自然保育署臺東分署|116-JML-02",
@@ -92756,7 +92436,7 @@
     "case_no": "1A16T540004",
     "title": "數位學習平台系統維護案(修正後)",
     "publish_date": "2026-11-30",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 430700,
     "agency": "桃園大眾捷運股份有限公司",
     "city": "中央／其他",
@@ -92765,7 +92445,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDQ0ODQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.651Z"
+    "updated_at": "2026-12-06T20:27:11.053Z"
   },
   {
     "uid": "經濟部產業發展署|116121107",
@@ -92852,7 +92532,7 @@
     "case_no": "11510001",
     "title": "「115學年度高級中等學校科技輔助自主學習暨強化數位教學推動計畫」財物採購(第二次)",
     "publish_date": "2026-12-01",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": null,
     "agency": "臺南市私立慈幼高級工商職業學校",
     "city": "臺南市",
@@ -92861,7 +92541,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU0ODQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.648Z"
+    "updated_at": "2026-12-06T20:27:11.052Z"
   },
   {
     "uid": "桃園市政府青年事務局|TYY-115-C039",
@@ -92925,7 +92605,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUyNzE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.649Z"
+    "updated_at": "2026-12-06T20:27:11.052Z"
   },
   {
     "uid": "交通部鐵道局|115CX046",
@@ -93069,7 +92749,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUwNjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.518Z"
+    "updated_at": "2026-12-06T20:27:13.991Z"
   },
   {
     "uid": "交通部觀光署東部海岸國家風景區管理處|T11504",
@@ -93085,7 +92765,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUwNjY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.518Z"
+    "updated_at": "2026-12-06T20:27:13.991Z"
   },
   {
     "uid": "衛生福利部國民健康署|A1151115",
@@ -93245,7 +92925,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDYyNjY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.647Z"
+    "updated_at": "2026-12-06T20:27:11.051Z"
   },
   {
     "uid": "衛生福利部食品藥物管理署|116TFDA-D-044",
@@ -93373,7 +93053,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY1MDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.647Z"
+    "updated_at": "2026-12-06T20:27:11.051Z"
   },
   {
     "uid": "臺東縣政府|115180330748",
@@ -93661,7 +93341,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUyNjk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.518Z"
+    "updated_at": "2026-12-06T20:27:13.991Z"
   },
   {
     "uid": "交通部觀光署馬祖國家風景區管理處|116-T003",
@@ -93677,7 +93357,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUxNzI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.301Z"
+    "updated_at": "2026-12-06T20:27:16.857Z"
   },
   {
     "uid": "經濟部|1160188",
@@ -93709,7 +93389,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU4NTc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.648Z"
+    "updated_at": "2026-12-06T20:27:11.051Z"
   },
   {
     "uid": "高雄市政府環境保護局|H16024",
@@ -93773,7 +93453,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU2NDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.405Z"
+    "updated_at": "2026-12-06T20:27:09.860Z"
   },
   {
     "uid": "雲林縣政府|1152E10099",
@@ -93956,7 +93636,7 @@
     "case_no": "1151208-2",
     "title": "116年度臺中市政府勞工局社群網站經營及其互動成效調查分析專業服務案",
     "publish_date": "2026-12-01",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 600000,
     "agency": "臺中市政府勞工局",
     "city": "臺中市",
@@ -93965,7 +93645,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUxNjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.741Z"
+    "updated_at": "2026-12-06T20:27:11.219Z"
   },
   {
     "uid": "臺北市政府青年局|116007",
@@ -94013,7 +93693,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDYyMDI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.516Z"
+    "updated_at": "2026-12-06T20:27:13.990Z"
   },
   {
     "uid": "澎湖縣政府環境保護局|EP116005",
@@ -94109,7 +93789,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY0MTE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.516Z"
+    "updated_at": "2026-12-06T20:27:13.990Z"
   },
   {
     "uid": "桃園市政府工務局|1151130-4",
@@ -94125,7 +93805,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDYzMDY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.300Z"
+    "updated_at": "2026-12-06T20:27:16.856Z"
   },
   {
     "uid": "桃園市政府青年事務局|TYY-115-C042",
@@ -94173,7 +93853,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDI5MzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.741Z"
+    "updated_at": "2026-12-06T20:27:11.219Z"
   },
   {
     "uid": "嘉義市政府消防局|11602",
@@ -94285,7 +93965,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUyMTM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.650Z"
+    "updated_at": "2026-12-06T20:27:11.052Z"
   },
   {
     "uid": "臺灣菸酒股份有限公司|115-1000-1-043",
@@ -94317,7 +93997,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODk5MDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.517Z"
+    "updated_at": "2026-12-06T20:27:13.990Z"
   },
   {
     "uid": "台灣電力股份有限公司水力施工處|6091555302",
@@ -94413,7 +94093,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODgzNDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.650Z"
+    "updated_at": "2026-12-06T20:27:11.053Z"
   },
   {
     "uid": "勞動部勞動力發展署|wda1150244",
@@ -94477,7 +94157,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU5Mjg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.647Z"
+    "updated_at": "2026-12-06T20:27:11.051Z"
   },
   {
     "uid": "花蓮縣政府|SO115111101",
@@ -94621,7 +94301,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDYzMzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.516Z"
+    "updated_at": "2026-12-06T20:27:13.990Z"
   },
   {
     "uid": "交通部觀光署|115110223",
@@ -94685,7 +94365,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUzMDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.649Z"
+    "updated_at": "2026-12-06T20:27:11.052Z"
   },
   {
     "uid": "基隆市政府|116sry01",
@@ -94724,7 +94404,7 @@
     "case_no": "KM115B008",
     "title": "富士牌數位乳房X光機(Amulet)三年期維護保養(含年度品質保證測試)暨高單價零件開口案",
     "publish_date": "2026-12-01",
-    "deadline": "2026-10-14",
+    "deadline": "2026-12-07",
     "budget": 7285000,
     "agency": "衛生福利部金門醫院",
     "city": "中央／其他",
@@ -94733,14 +94413,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUyNzA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.649Z"
+    "updated_at": "2026-12-06T20:27:11.052Z"
   },
   {
     "uid": "屏東縣政府|C1151130-3",
     "case_no": "C1151130-3",
     "title": "無線轉播站勘查及採訪地方文化活動相關推廣業務車輛租賃",
     "publish_date": "2026-12-01",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 279900,
     "agency": "屏東縣政府",
     "city": "屏東縣",
@@ -94749,7 +94429,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU5Njg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.517Z"
+    "updated_at": "2026-12-06T20:27:13.990Z"
   },
   {
     "uid": "雲林縣衛生局|11531",
@@ -94797,7 +94477,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU2NTQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.517Z"
+    "updated_at": "2026-12-06T20:27:13.990Z"
   },
   {
     "uid": "嘉義縣政府|115HA583",
@@ -94941,7 +94621,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU2Mzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.648Z"
+    "updated_at": "2026-12-06T20:27:11.052Z"
   },
   {
     "uid": "衛生福利部臺南醫院|TNHP1151013",
@@ -94989,7 +94669,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDgxODI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.639Z"
+    "updated_at": "2026-12-06T20:27:11.048Z"
   },
   {
     "uid": "彰化縣政府|115-041-054-231",
@@ -95005,7 +94685,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc5OTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.639Z"
+    "updated_at": "2026-12-06T20:27:11.048Z"
   },
   {
     "uid": "新北市立永和國民中學|1151120",
@@ -95037,7 +94717,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc3MTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.514Z"
+    "updated_at": "2026-12-06T20:27:13.989Z"
   },
   {
     "uid": "屏東縣琉球鄉公所|115000039",
@@ -95092,7 +94772,7 @@
     "case_no": "115284",
     "title": "「虛擬製作技術推廣計畫行政人力服務」勞務採購案",
     "publish_date": "2026-12-02",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 844850,
     "agency": "高雄市政府文化局",
     "city": "高雄市",
@@ -95101,7 +94781,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY2Mjk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.515Z"
+    "updated_at": "2026-12-06T20:27:13.990Z"
   },
   {
     "uid": "核能安全委員會|NSC11510048L",
@@ -95245,7 +94925,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg4NDI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.637Z"
+    "updated_at": "2026-12-06T20:27:11.047Z"
   },
   {
     "uid": "新北市貢寮區澳底國民小學|Aodi-1151208",
@@ -95277,7 +94957,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg2NzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.638Z"
+    "updated_at": "2026-12-06T20:27:11.048Z"
   },
   {
     "uid": "苗栗縣苑裡鎮公所|11511181",
@@ -95357,7 +95037,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg3NzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.637Z"
+    "updated_at": "2026-12-06T20:27:11.048Z"
   },
   {
     "uid": "新竹縣政府|T115-B03",
@@ -95389,7 +95069,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDgzNzg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.639Z"
+    "updated_at": "2026-12-06T20:27:11.048Z"
   },
   {
     "uid": "臺南市私立南英高級商工職業學校|1151214",
@@ -95437,7 +95117,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY3MjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.644Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "高雄市政府環境保護局|H16033",
@@ -95565,7 +95245,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU0NTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.645Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "新竹市環境保護局|11503129",
@@ -95588,7 +95268,7 @@
     "case_no": "115015",
     "title": "116年度文書處理及檔案影像數位化等作業勞務承攬委外採購案",
     "publish_date": "2026-12-02",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 5809650,
     "agency": "金融監督管理委員會銀行局",
     "city": "中央／其他",
@@ -95597,7 +95277,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDcxMjY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.643Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "桃園市政府海岸及資源循環工程處|1150015620",
@@ -95677,7 +95357,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTU1NzM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.644Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "桃園市政府環境保護局|1150099529",
@@ -95821,7 +95501,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDU5MjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.405Z"
+    "updated_at": "2026-12-06T20:27:09.860Z"
   },
   {
     "uid": "農業部|11562T",
@@ -96029,7 +95709,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDgyODU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.512Z"
+    "updated_at": "2026-12-06T20:27:13.989Z"
   },
   {
     "uid": "行政院人事行政總處公務人力發展學院|11513015",
@@ -96093,7 +95773,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc0MjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.641Z"
+    "updated_at": "2026-12-06T20:27:11.049Z"
   },
   {
     "uid": "新北市淡水區公所|CY116002",
@@ -96109,7 +95789,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg3OTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.637Z"
+    "updated_at": "2026-12-06T20:27:11.048Z"
   },
   {
     "uid": "嘉義市政府|115356",
@@ -96125,7 +95805,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg0ODQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.512Z"
+    "updated_at": "2026-12-06T20:27:13.988Z"
   },
   {
     "uid": "彰化縣環境保護局|1150074619",
@@ -96157,7 +95837,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg1NDI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:34.948Z"
+    "updated_at": "2026-12-06T20:27:15.510Z"
   },
   {
     "uid": "彰化縣政府|116-174-014-331",
@@ -96237,7 +95917,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc4NTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.640Z"
+    "updated_at": "2026-12-06T20:27:11.049Z"
   },
   {
     "uid": "彰化縣衛生局|1151210T",
@@ -96253,7 +95933,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg1NzY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.638Z"
+    "updated_at": "2026-12-06T20:27:11.048Z"
   },
   {
     "uid": "行政院人事行政總處公務人力發展學院|11513013",
@@ -96301,14 +95981,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY5ODA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.643Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "臺中市政府文化局|115119",
     "case_no": "115119",
     "title": "2027臺中街頭藝術推廣發展計畫委託專業服務採購案",
     "publish_date": "2026-12-02",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 1390000,
     "agency": "臺中市政府文化局",
     "city": "臺中市",
@@ -96317,14 +95997,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc5NjI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.513Z"
+    "updated_at": "2026-12-06T20:27:13.989Z"
   },
   {
     "uid": "臺北榮民總醫院|115TA104Q",
     "case_no": "115TA104Q",
     "title": "32吋智慧型診間多媒體叫號報到機",
     "publish_date": "2026-12-02",
-    "deadline": "2026-11-30",
+    "deadline": "2026-12-07",
     "budget": 4945000,
     "agency": "臺北榮民總醫院",
     "city": "中央／其他",
@@ -96333,7 +96013,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDcyMjQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.403Z"
+    "updated_at": "2026-12-06T20:27:09.860Z"
   },
   {
     "uid": "新北市立金山高級中學|115029",
@@ -96413,7 +96093,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg5MjQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.636Z"
+    "updated_at": "2026-12-06T20:27:11.047Z"
   },
   {
     "uid": "立法院|1150800213",
@@ -96429,7 +96109,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDczNTc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.642Z"
+    "updated_at": "2026-12-06T20:27:11.049Z"
   },
   {
     "uid": "立法院|1150800203",
@@ -96445,7 +96125,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDcyMjk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.643Z"
+    "updated_at": "2026-12-06T20:27:11.049Z"
   },
   {
     "uid": "經濟部水利署第七河川分署|MOEAWRA1160193",
@@ -96494,22 +96174,6 @@
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDgzMDU=",
     "source_name": "政府電子採購網",
     "updated_at": "2026-12-02T15:05:01.035Z"
-  },
-  {
-    "uid": "花蓮縣文化局|CU1151112-2",
-    "case_no": "CU1151112-2",
-    "title": "花蓮文化圜區演藝堂再造計畫-劇場設備採購",
-    "publish_date": "2026-12-02",
-    "deadline": null,
-    "budget": 71545295,
-    "agency": "花蓮縣文化局",
-    "city": "花蓮縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODc5MjI=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-01T16:00:01.163Z"
   },
   {
     "uid": "花蓮縣環境保護局|EPB115102802",
@@ -96564,7 +96228,7 @@
     "case_no": "B052-1151119-1B",
     "title": "屏東縣政府社會處志願服務推廣中心辦公空間設施設備採購案",
     "publish_date": "2026-12-02",
-    "deadline": "2026-11-30",
+    "deadline": "2026-12-07",
     "budget": 8000000,
     "agency": "屏東縣政府",
     "city": "屏東縣",
@@ -96573,7 +96237,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDgwMDg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.513Z"
+    "updated_at": "2026-12-06T20:27:13.989Z"
   },
   {
     "uid": "雲林縣四湖鄉建陽國民小學|BBB1151201",
@@ -96605,7 +96269,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDczODU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.642Z"
+    "updated_at": "2026-12-06T20:27:11.049Z"
   },
   {
     "uid": "苗栗縣政府|115174B",
@@ -96628,7 +96292,7 @@
     "case_no": "115174f",
     "title": "苗栗縣政府政策宣傳影音拍攝委託專業服務案",
     "publish_date": "2026-12-02",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 1200000,
     "agency": "苗栗縣政府",
     "city": "苗栗縣",
@@ -96637,7 +96301,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc3OTE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.052Z"
+    "updated_at": "2026-12-06T20:27:12.558Z"
   },
   {
     "uid": "經濟部產業發展署|116121104",
@@ -96749,7 +96413,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDcxNjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.515Z"
+    "updated_at": "2026-12-06T20:27:13.989Z"
   },
   {
     "uid": "台灣中油股份有限公司|AEA1558002",
@@ -96845,7 +96509,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDgzNDk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.512Z"
+    "updated_at": "2026-12-06T20:27:13.989Z"
   },
   {
     "uid": "國立臺灣美術館|115134",
@@ -96861,7 +96525,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg5MDk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.109Z"
+    "updated_at": "2026-12-06T20:27:12.547Z"
   },
   {
     "uid": "國防部軍醫局|NE15057P038",
@@ -96877,14 +96541,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc3NjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.640Z"
+    "updated_at": "2026-12-06T20:27:11.049Z"
   },
   {
     "uid": "國家圖書館|115-A-075",
     "case_no": "115-A-075",
     "title": "國家圖書館南部分館多媒體互動裝置硬體購置暨管理系統採購案",
     "publish_date": "2026-12-02",
-    "deadline": "2026-11-30",
+    "deadline": "2026-12-07",
     "budget": 7000000,
     "agency": "國家圖書館",
     "city": "中央／其他",
@@ -96893,7 +96557,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY4MTM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.404Z"
+    "updated_at": "2026-12-06T20:27:09.860Z"
   },
   {
     "uid": "基隆市文化觀光局|115KL134B",
@@ -97005,7 +96669,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDI5NzY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.646Z"
+    "updated_at": "2026-12-06T20:27:11.051Z"
   },
   {
     "uid": "新北市平溪區十分國民小學|SHES-1151105",
@@ -97053,7 +96717,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg1ODU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.052Z"
+    "updated_at": "2026-12-06T20:27:12.558Z"
   },
   {
     "uid": "花蓮縣新城鄉公所|rk115050",
@@ -97101,7 +96765,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY4NDk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.644Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "僑務委員會|1150070139C",
@@ -97117,7 +96781,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY4MjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:34.949Z"
+    "updated_at": "2026-12-06T20:27:15.510Z"
   },
   {
     "uid": "嘉義縣東石鄉東石國民小學|tsps1151124",
@@ -97245,7 +96909,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUxNjQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.646Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "國防部|GF15031L297",
@@ -97261,7 +96925,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY3MTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.645Z"
+    "updated_at": "2026-12-06T20:27:11.050Z"
   },
   {
     "uid": "國立清華大學附設實驗國民小學|1151102",
@@ -97284,7 +96948,7 @@
     "case_no": "NEHS-KH-115B-06",
     "title": "數位學習實施計畫-iPadOS作業系統平板電腦及行動充電車財物採購案",
     "publish_date": "2026-12-02",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 2250100,
     "agency": "國立高科實驗高級中等學校",
     "city": "中央／其他",
@@ -97293,7 +96957,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc2MTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.641Z"
+    "updated_at": "2026-12-06T20:27:11.049Z"
   },
   {
     "uid": "臺中榮民總醫院|TVG116P01",
@@ -97316,7 +96980,7 @@
     "case_no": "PTP115-45",
     "title": "數位鑑識進階分析平臺軟體採購案",
     "publish_date": "2026-12-02",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 2200000,
     "agency": "屏東縣政府警察局",
     "city": "屏東縣",
@@ -97325,7 +96989,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM3ODc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.646Z"
+    "updated_at": "2026-12-06T20:27:11.051Z"
   },
   {
     "uid": "交通部觀光署花東縱谷國家風景區管理處|A1513-oylm11509",
@@ -97348,7 +97012,7 @@
     "case_no": "C1151124-3",
     "title": "縣政推廣業務車輛租賃",
     "publish_date": "2026-12-02",
-    "deadline": "2026-11-30",
+    "deadline": "2026-12-07",
     "budget": 279900,
     "agency": "屏東縣政府",
     "city": "屏東縣",
@@ -97357,7 +97021,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc1NjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.514Z"
+    "updated_at": "2026-12-06T20:27:13.989Z"
   },
   {
     "uid": "駐外機構|ISR1150016",
@@ -97405,7 +97069,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDcxMzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.483Z"
+    "updated_at": "2026-12-06T20:27:14.027Z"
   },
   {
     "uid": "花蓮縣光復鄉公所|1151117-B78",
@@ -97469,14 +97133,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDA3NTQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:34.948Z"
+    "updated_at": "2026-12-06T20:27:15.510Z"
   },
   {
     "uid": "新北市政府捷運工程局|11542",
     "case_no": "11542",
     "title": "「116年度新北捷運工程紀錄片拍攝」勞務採購案",
     "publish_date": "2026-12-03",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 1350000,
     "agency": "新北市政府捷運工程局",
     "city": "新北市",
@@ -97485,7 +97149,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDk0MzM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:32.052Z"
+    "updated_at": "2026-12-06T20:27:12.558Z"
   },
   {
     "uid": "國立臺灣博物館|NTM115013a",
@@ -97533,7 +97197,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA4MDA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.633Z"
+    "updated_at": "2026-12-06T20:27:11.045Z"
   },
   {
     "uid": "臺中榮民總醫院埔里分院|SEMS11504",
@@ -97556,7 +97220,7 @@
     "case_no": "1151118",
     "title": "116年3D列印暨數位創意設計班Creo設計模組教育版(3年租賃)教學軟體採購案",
     "publish_date": "2026-12-03",
-    "deadline": "2026-11-25",
+    "deadline": "2026-12-07",
     "budget": 750000,
     "agency": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心",
     "city": "中央／其他",
@@ -97565,7 +97229,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDc2MDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.636Z"
+    "updated_at": "2026-12-06T20:27:11.047Z"
   },
   {
     "uid": "桃園市政府工務局|1151202-6",
@@ -97581,7 +97245,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA4OTA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.632Z"
+    "updated_at": "2026-12-06T20:27:11.045Z"
   },
   {
     "uid": "臺北市政府工務局|1151126S0157a116",
@@ -97597,7 +97261,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTAxNTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.634Z"
+    "updated_at": "2026-12-06T20:27:11.046Z"
   },
   {
     "uid": "彰化縣政府|116-094-021-344",
@@ -97613,7 +97277,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDk1NDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.291Z"
+    "updated_at": "2026-12-06T20:27:16.855Z"
   },
   {
     "uid": "臺北市立交響樂團|11608",
@@ -97629,7 +97293,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDUxMjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.511Z"
+    "updated_at": "2026-12-06T20:27:13.988Z"
   },
   {
     "uid": "國立故宮博物院|NPM115110",
@@ -97668,7 +97332,7 @@
     "case_no": "1150014",
     "title": "116年度新竹市校園就業博覽會行銷宣傳",
     "publish_date": "2026-12-03",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 500000,
     "agency": "新竹市青年發展中心",
     "city": "新竹市",
@@ -97677,7 +97341,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDkzMTQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:34.948Z"
+    "updated_at": "2026-12-06T20:27:15.510Z"
   },
   {
     "uid": "臺東縣政府|115940530773",
@@ -97693,7 +97357,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA5MTc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.290Z"
+    "updated_at": "2026-12-06T20:27:16.855Z"
   },
   {
     "uid": "農業部林業及自然保育署航測及遙測分署|115B007-W",
@@ -97725,7 +97389,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDkyNzc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.635Z"
+    "updated_at": "2026-12-06T20:27:11.046Z"
   },
   {
     "uid": "臺灣菸酒股份有限公司烏日啤酒廠|115-3000-2-035",
@@ -97741,7 +97405,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA1MDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.511Z"
+    "updated_at": "2026-12-06T20:27:13.988Z"
   },
   {
     "uid": "經濟部智慧財產局|11580022690",
@@ -97757,14 +97421,14 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA2MzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.402Z"
+    "updated_at": "2026-12-06T20:27:09.859Z"
   },
   {
     "uid": "新竹市青年發展中心|1150013",
     "case_no": "1150013",
     "title": "116年新竹市青年發展中心網路社群平台經營管理",
     "publish_date": "2026-12-03",
-    "deadline": null,
+    "deadline": "2026-12-07",
     "budget": 900000,
     "agency": "新竹市青年發展中心",
     "city": "新竹市",
@@ -97773,7 +97437,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDkzMDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.740Z"
+    "updated_at": "2026-12-06T20:27:11.219Z"
   },
   {
     "uid": "原住民族委員會|115115",
@@ -97789,7 +97453,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTAxMTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.403Z"
+    "updated_at": "2026-12-06T20:27:09.860Z"
   },
   {
     "uid": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心|1151116",
@@ -97805,7 +97469,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA3NTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.633Z"
+    "updated_at": "2026-12-06T20:27:11.046Z"
   },
   {
     "uid": "南投縣政府|116-07-06-003E",
@@ -97821,7 +97485,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDkzMTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.739Z"
+    "updated_at": "2026-12-06T20:27:11.219Z"
   },
   {
     "uid": "立法院|1151300092",
@@ -97853,7 +97517,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA1NDQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.634Z"
+    "updated_at": "2026-12-06T20:27:11.046Z"
   },
   {
     "uid": "運動部|115-01-027",
@@ -97869,7 +97533,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA3MzI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.633Z"
+    "updated_at": "2026-12-06T20:27:11.046Z"
   },
   {
     "uid": "國立臺東專科學校|B115012",
@@ -97885,7 +97549,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTAxNzA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.291Z"
+    "updated_at": "2026-12-06T20:27:16.855Z"
   },
   {
     "uid": "花蓮縣花蓮市鑄強國民小學|TC1150911",
@@ -97901,7 +97565,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNzAyMTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.636Z"
+    "updated_at": "2026-12-06T20:27:11.047Z"
   },
   {
     "uid": "苗栗縣議會|1151127",
@@ -97917,7 +97581,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA3MDQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.634Z"
+    "updated_at": "2026-12-06T20:27:11.046Z"
   },
   {
     "uid": "財團法人農業科技研究院|1150225",
@@ -97949,7 +97613,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDcwMzA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.511Z"
+    "updated_at": "2026-12-06T20:27:13.988Z"
   },
   {
     "uid": "衛生福利部桃園醫院|C1151127",
@@ -97965,7 +97629,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDk3NDg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.403Z"
+    "updated_at": "2026-12-06T20:27:09.860Z"
   },
   {
     "uid": "新竹縣立竹北實驗高級中等學校|11519",
@@ -97981,7 +97645,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA5MzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.632Z"
+    "updated_at": "2026-12-06T20:27:11.045Z"
   },
   {
     "uid": "國立屏東科技大學|1151130172",
@@ -97997,7 +97661,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDk4MDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.635Z"
+    "updated_at": "2026-12-06T20:27:11.046Z"
   },
   {
     "uid": "國家安全局|116M13020265-1",
@@ -98093,7 +97757,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMxNzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.505Z"
+    "updated_at": "2026-12-06T20:27:13.985Z"
   },
   {
     "uid": "苗栗縣政府|115324",
@@ -98125,7 +97789,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTEzNTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.510Z"
+    "updated_at": "2026-12-06T20:27:13.987Z"
   },
   {
     "uid": "臺中市政府衛生局|115A07",
@@ -98144,22 +97808,6 @@
     "updated_at": "2026-12-06T11:48:36.394Z"
   },
   {
-    "uid": "國家發展委員會|ndc115061",
-    "case_no": "ndc115061",
-    "title": "「116年重點產業國際人才布局推動計畫」委託辦理案",
-    "publish_date": "2026-12-04",
-    "deadline": null,
-    "budget": 25000000,
-    "agency": "國家發展委員會",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTQ1NDc=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-03T17:15:31.969Z"
-  },
-  {
     "uid": "桃園市政府青年事務局|TYY-115-C043",
     "case_no": "TYY-115-C043",
     "title": "「116年電視暨平面報紙媒體宣傳通路標案」勞務採購案",
@@ -98173,7 +97821,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI0MTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.400Z"
+    "updated_at": "2026-12-06T20:27:09.859Z"
   },
   {
     "uid": "花蓮縣政府|AB1150009119",
@@ -98237,23 +97885,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI2Njg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.628Z"
-  },
-  {
-    "uid": "教育部|1154103882",
-    "case_no": "1154103882",
-    "title": "「教育部 115 年家庭教育數位影片」採購案",
-    "publish_date": "2026-12-04",
-    "deadline": null,
-    "budget": 10000000,
-    "agency": "教育部",
-    "city": "中央／其他",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI3MTc=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-03T17:15:24.880Z"
+    "updated_at": "2026-12-06T20:27:11.043Z"
   },
   {
     "uid": "桃園市政府體育局|115048",
@@ -98285,7 +97917,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE3OTA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.507Z"
+    "updated_at": "2026-12-06T20:27:13.986Z"
   },
   {
     "uid": "法務部調查局|11514530410",
@@ -98301,7 +97933,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMxNzA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.627Z"
+    "updated_at": "2026-12-06T20:27:11.043Z"
   },
   {
     "uid": "新北市土城區土城國民小學|1151203",
@@ -98333,7 +97965,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTM3MTE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:46.896Z"
+    "updated_at": "2026-12-06T20:27:28.113Z"
   },
   {
     "uid": "衛生福利部|M1527498",
@@ -98349,23 +97981,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE2OTQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.508Z"
-  },
-  {
-    "uid": "保證責任嘉義縣東石雜糧生產合作社|1151204",
-    "case_no": "1151204",
-    "title": "115-116年度東石雜糧生產合作社花生韌性強化與產業鏈升級示範計畫(第1期)",
-    "publish_date": "2026-12-04",
-    "deadline": null,
-    "budget": 102675000,
-    "agency": "保證責任嘉義縣東石雜糧生產合作社",
-    "city": "嘉義縣",
-    "winner": "未公告",
-    "award_date": null,
-    "status": "招標公告",
-    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE5MTA=",
-    "source_name": "政府電子採購網",
-    "updated_at": "2026-12-03T17:15:31.984Z"
+    "updated_at": "2026-12-06T20:27:13.986Z"
   },
   {
     "uid": "衛生福利部|M1509444",
@@ -98397,7 +98013,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTUxMDI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:49.345Z"
+    "updated_at": "2026-12-06T20:27:30.732Z"
   },
   {
     "uid": "屏東縣林邊鄉公所|115010-1",
@@ -98509,7 +98125,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTM4MjA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:55.561Z"
+    "updated_at": "2026-12-06T20:27:37.483Z"
   },
   {
     "uid": "臺北市政府觀光傳播局|1150032D-01",
@@ -98525,7 +98141,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTMyNjQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:49:07.857Z"
+    "updated_at": "2026-12-06T20:27:48.771Z"
   },
   {
     "uid": "臺中市政府運動局|115120402",
@@ -98589,7 +98205,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI2NTA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.628Z"
+    "updated_at": "2026-12-06T20:27:11.043Z"
   },
   {
     "uid": "國立嘉義大學附設實驗國民小學|1151118-A",
@@ -98605,7 +98221,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTExMjM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.630Z"
+    "updated_at": "2026-12-06T20:27:11.044Z"
   },
   {
     "uid": "國立西螺高級農工職業學校|26-1151124",
@@ -98621,7 +98237,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA2MzY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.631Z"
+    "updated_at": "2026-12-06T20:27:11.045Z"
   },
   {
     "uid": "新北市政府衛生局|115040",
@@ -98637,7 +98253,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTQxNzE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:49:02.232Z"
+    "updated_at": "2026-12-06T20:27:43.563Z"
   },
   {
     "uid": "交通部公路局臺北區監理所|1151026",
@@ -98653,7 +98269,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI1NjU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.628Z"
+    "updated_at": "2026-12-06T20:27:11.044Z"
   },
   {
     "uid": "雲林縣立石榴國民中學|B1151113",
@@ -98685,7 +98301,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTEwNDg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.631Z"
+    "updated_at": "2026-12-06T20:27:11.045Z"
   },
   {
     "uid": "國立新營高級工業職業學校|11513",
@@ -98701,7 +98317,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTI0OTk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:50.163Z"
+    "updated_at": "2026-12-06T20:27:31.606Z"
   },
   {
     "uid": "桃園市立觀音高級中等學校|115-G014",
@@ -98733,7 +98349,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTI0NDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:59.992Z"
+    "updated_at": "2026-12-06T20:27:41.220Z"
   },
   {
     "uid": "高雄市政府衛生局|115C063",
@@ -98781,7 +98397,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE2MTE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:34.947Z"
+    "updated_at": "2026-12-06T20:27:15.510Z"
   },
   {
     "uid": "國防部軍醫局|NF16013P017",
@@ -98797,7 +98413,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDI0NjE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.632Z"
+    "updated_at": "2026-12-06T20:27:11.045Z"
   },
   {
     "uid": "經濟部產業園區管理局臺北分局|104116-02-010",
@@ -98845,7 +98461,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTIwNjY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.629Z"
+    "updated_at": "2026-12-06T20:27:11.044Z"
   },
   {
     "uid": "臺中市政府環境保護局|P1151203114",
@@ -98877,7 +98493,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI0Mjg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.737Z"
+    "updated_at": "2026-12-06T20:27:11.218Z"
   },
   {
     "uid": "國立中正大學|A1151203-2",
@@ -98893,7 +98509,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE5MDY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.506Z"
+    "updated_at": "2026-12-06T20:27:13.985Z"
   },
   {
     "uid": "衛生福利部國民健康署|D1151219",
@@ -98957,7 +98573,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE2MzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.630Z"
+    "updated_at": "2026-12-06T20:27:11.044Z"
   },
   {
     "uid": "屏東縣政府環境保護局|1151121-A",
@@ -98989,7 +98605,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTIzMDA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:57.773Z"
+    "updated_at": "2026-12-06T20:27:38.849Z"
   },
   {
     "uid": "衛生福利部|M1601115",
@@ -99037,7 +98653,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI2Njc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.399Z"
+    "updated_at": "2026-12-06T20:27:09.858Z"
   },
   {
     "uid": "衛生福利部食品藥物管理署|MOHW116-FDA-D-113-000432",
@@ -99069,7 +98685,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDY3Mjk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.511Z"
+    "updated_at": "2026-12-06T20:27:13.987Z"
   },
   {
     "uid": "澎湖縣政府|YC-11601",
@@ -99085,7 +98701,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE3NTY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.508Z"
+    "updated_at": "2026-12-06T20:27:13.986Z"
   },
   {
     "uid": "南投縣政府環境保護局|116-011",
@@ -99117,7 +98733,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTQ1Njc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:44.960Z"
+    "updated_at": "2026-12-06T20:27:26.073Z"
   },
   {
     "uid": "經濟部產業園區管理局臺南分局|300116A1",
@@ -99181,7 +98797,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMxMTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.286Z"
+    "updated_at": "2026-12-06T20:27:16.854Z"
   },
   {
     "uid": "桃園市政府工務局|1151203-4",
@@ -99261,7 +98877,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI0NzQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.737Z"
+    "updated_at": "2026-12-06T20:27:11.218Z"
   },
   {
     "uid": "南投縣政府|116-05-06-001-B",
@@ -99469,7 +99085,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTM4MDA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:43.997Z"
+    "updated_at": "2026-12-06T20:27:25.070Z"
   },
   {
     "uid": "經濟部|11512014000",
@@ -99501,7 +99117,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA0ODY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.510Z"
+    "updated_at": "2026-12-06T20:27:13.987Z"
   },
   {
     "uid": "經濟部產業園區管理局|11612301",
@@ -99533,7 +99149,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE4ODY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.630Z"
+    "updated_at": "2026-12-06T20:27:11.044Z"
   },
   {
     "uid": "連江縣政府|116GE01",
@@ -99549,7 +99165,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE3MzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.508Z"
+    "updated_at": "2026-12-06T20:27:13.986Z"
   },
   {
     "uid": "桃園市政府就業職訓服務處|1151202-1",
@@ -99565,7 +99181,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE0NTg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.402Z"
+    "updated_at": "2026-12-06T20:27:09.859Z"
   },
   {
     "uid": "農業部農村發展及水土保持署臺中分署|116WS028",
@@ -99693,7 +99309,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE0MTM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.289Z"
+    "updated_at": "2026-12-06T20:27:16.855Z"
   },
   {
     "uid": "農業部農村發展及水土保持署臺中分署|116WS036",
@@ -99741,7 +99357,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI1MTI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.505Z"
+    "updated_at": "2026-12-06T20:27:13.985Z"
   },
   {
     "uid": "交通部觀光署茂林國家風景區管理處|115040512",
@@ -99757,7 +99373,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE1NTc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.509Z"
+    "updated_at": "2026-12-06T20:27:13.986Z"
   },
   {
     "uid": "桃園市政府工務局|1151203-2",
@@ -99773,7 +99389,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTIyNDQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:29.401Z"
+    "updated_at": "2026-12-06T20:27:09.859Z"
   },
   {
     "uid": "桃園市政府海岸及資源循環工程處|1150016263",
@@ -99805,7 +99421,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTI5Nzg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:49:04.442Z"
+    "updated_at": "2026-12-06T20:27:44.871Z"
   },
   {
     "uid": "經濟部智慧財產局|11580020540",
@@ -99821,7 +99437,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTUwNjY=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:48.526Z"
+    "updated_at": "2026-12-06T20:27:29.856Z"
   },
   {
     "uid": "新北市政府動物保護防疫處|202638",
@@ -99869,7 +99485,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDg1MjI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.739Z"
+    "updated_at": "2026-12-06T20:27:11.218Z"
   },
   {
     "uid": "農業部農村發展及水土保持署臺北分署|116-13-01-009",
@@ -99949,7 +99565,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTM5NzU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:45.931Z"
+    "updated_at": "2026-12-06T20:27:27.092Z"
   },
   {
     "uid": "屏東縣政府|A058-1151203-2",
@@ -99965,7 +99581,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI4MDM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.505Z"
+    "updated_at": "2026-12-06T20:27:13.985Z"
   },
   {
     "uid": "臺中市大雅區六寶國民小學|115005",
@@ -99997,7 +99613,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE4OTQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.629Z"
+    "updated_at": "2026-12-06T20:27:11.044Z"
   },
   {
     "uid": "環境部|116AA008",
@@ -100077,7 +99693,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE0Nzk=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.509Z"
+    "updated_at": "2026-12-06T20:27:13.987Z"
   },
   {
     "uid": "苗栗縣政府|115176B",
@@ -100189,7 +99805,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTIxMDE=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.629Z"
+    "updated_at": "2026-12-06T20:27:11.044Z"
   },
   {
     "uid": "衛生福利部中央健康保險署|M1150682264",
@@ -100205,7 +99821,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE0ODQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.738Z"
+    "updated_at": "2026-12-06T20:27:11.218Z"
   },
   {
     "uid": "農業部林業及自然保育署|FANCAK-1150429",
@@ -100237,7 +99853,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTMyNzg=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:47.712Z"
+    "updated_at": "2026-12-06T20:27:28.985Z"
   },
   {
     "uid": "新北市政府採購處|1151203-4",
@@ -100269,7 +99885,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTMxMTU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:53.358Z"
+    "updated_at": "2026-12-06T20:27:35.163Z"
   },
   {
     "uid": "新北市立鶯歌高級工商職業學校|yk1150614-1",
@@ -100285,7 +99901,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTMxMDc=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:52.151Z"
+    "updated_at": "2026-12-06T20:27:33.652Z"
   },
   {
     "uid": "新竹市政府|115A143",
@@ -100349,7 +99965,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE3ODM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.507Z"
+    "updated_at": "2026-12-06T20:27:13.986Z"
   },
   {
     "uid": "運動部全民運動署|115-02-063",
@@ -100365,7 +99981,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI1OTI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.736Z"
+    "updated_at": "2026-12-06T20:27:11.217Z"
   },
   {
     "uid": "嘉義縣梅山鄉太平國民小學|tpps1151028",
@@ -100397,7 +100013,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTEwNDI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.631Z"
+    "updated_at": "2026-12-06T20:27:11.045Z"
   },
   {
     "uid": "國立臺灣大學|1151284",
@@ -100413,7 +100029,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTIwNTM=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:33.506Z"
+    "updated_at": "2026-12-06T20:27:13.985Z"
   },
   {
     "uid": "中華郵政股份有限公司臺中郵局|11568a1150",
@@ -100429,7 +100045,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTEzNDQ=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:36.289Z"
+    "updated_at": "2026-12-06T20:27:16.855Z"
   },
   {
     "uid": "臺銀人壽保險股份有限公司|115-005-104-CL-1-975",
@@ -100445,7 +100061,7 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTIyNzI=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.737Z"
+    "updated_at": "2026-12-06T20:27:11.218Z"
   },
   {
     "uid": "經濟部產業發展署|116121602",
@@ -100477,7 +100093,7 @@
     "status": "決標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTMxNjA=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:43.001Z"
+    "updated_at": "2026-12-06T20:27:23.987Z"
   },
   {
     "uid": "屏東縣政府|C1151203-1",
@@ -100509,6 +100125,2054 @@
     "status": "招標公告",
     "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMxNDU=",
     "source_name": "政府電子採購網",
-    "updated_at": "2026-12-06T11:48:30.627Z"
+    "updated_at": "2026-12-06T20:27:11.043Z"
+  },
+  {
+    "uid": "新竹縣關西鎮公所|115GX1101",
+    "case_no": "115GX1101",
+    "title": "「114-115年城鎮風貌及創生環境營造計畫」-115年新竹縣關西鎮北斗環保生態公園環境改善」工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3607000,
+    "agency": "新竹縣關西鎮公所",
+    "city": "新竹縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE5MTI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.956Z"
+  },
+  {
+    "uid": "桃園市政府青年事務局|TYY-115-C044",
+    "case_no": "TYY-115-C044",
+    "title": "「116年青年政策宣導廣播製播暨行銷案」勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1400000,
+    "agency": "桃園市政府青年事務局",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI0ODg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.854Z"
+  },
+  {
+    "uid": "勞動部勞動力發展署高屏澎東分署|kwda1150124",
+    "case_no": "kwda1150124",
+    "title": "「116年度委外提升待業者勞動力職業訓練計畫(工業機械與營造類)採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 16680000,
+    "agency": "勞動部勞動力發展署高屏澎東分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMzMjU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.954Z"
+  },
+  {
+    "uid": "新竹縣政府教育局|1157811738",
+    "case_no": "1157811738",
+    "title": "「116年度新竹縣青年網路節目製播計畫委託專業服務案」",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2500000,
+    "agency": "新竹縣政府教育局",
+    "city": "新竹縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5NjY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.950Z"
+  },
+  {
+    "uid": "國家發展委員會|ndc115061",
+    "case_no": "ndc115061",
+    "title": "「116年重點產業國際人才布局推動計畫」委託辦理案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 25000000,
+    "agency": "國家發展委員會",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTQ1NDc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.955Z"
+  },
+  {
+    "uid": "臺北市政府工務局|1151030S0138a116",
+    "case_no": "1151030S0138a116",
+    "title": "「116年推動工商業節約能源及節能績優評獎計畫」委託專業服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 16350000,
+    "agency": "臺北市政府工務局",
+    "city": "臺北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4OTM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "桃園市政府住宅發展及都市更新處|OHDUR1151204",
+    "case_no": "OHDUR1151204",
+    "title": "「桃園市住宅政策規劃媒體宣傳」委託專業服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1000000,
+    "agency": "桃園市政府住宅發展及都市更新處",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ2MTU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:09.857Z"
+  },
+  {
+    "uid": "教育部|1154103882",
+    "case_no": "1154103882",
+    "title": "「教育部 115 年家庭教育數位影片」採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 10000000,
+    "agency": "教育部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI3MTc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.043Z"
+  },
+  {
+    "uid": "交通部觀光署雲嘉南濱海國家風景區管理處|115001011",
+    "case_no": "115001011",
+    "title": "「極西新亮點旗艦計畫」開發行政許可(興辦及海審等)委託案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 9800000,
+    "agency": "交通部觀光署雲嘉南濱海國家風景區管理處",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzOTk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "農業部農田水利署|KS116I001",
+    "case_no": "KS116I001",
+    "title": "「應用高精度數值地形模型於智慧灌溉節水創新模式模擬與智慧水門數位雙生系統擴充計畫」委託專業服務",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3500000,
+    "agency": "農業部農田水利署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyMTQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.041Z"
+  },
+  {
+    "uid": "新竹縣關西鎮公所|115WEI-10",
+    "case_no": "115WEI-10",
+    "title": "114-115年「城鎮風貌及創生環境營造計畫」- 115年新竹縣關西鎮「拾光莓好-漫遊石光」綠美化工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3154200,
+    "agency": "新竹縣關西鎮公所",
+    "city": "新竹縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDk0MTI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.956Z"
+  },
+  {
+    "uid": "桃園市立楊梅國民中學|ymjhs-115014",
+    "case_no": "ymjhs-115014",
+    "title": "114-116年公立國民中小學老舊廁所整修工程計畫（第2批）-活動中心委託規劃設計監造技術服務",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 405118,
+    "agency": "桃園市立楊梅國民中學",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMzMzU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "國立新竹特殊教育學校|11512B06",
+    "case_no": "11512B06",
+    "title": "114學年度國立特殊教育學校充實教學設備計畫-互動觸控顯示器及白板財物採購",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 538833,
+    "agency": "國立新竹特殊教育學校",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzNjc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "衛生福利部|M1527499",
+    "case_no": "M1527499",
+    "title": "115-116年度「口腔癌篩檢與臨床診療指引發展與推廣計畫」",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2000000,
+    "agency": "衛生福利部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMyMDA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.984Z"
+  },
+  {
+    "uid": "衛生福利部|M1501466",
+    "case_no": "M1501466",
+    "title": "115-116年度「醫院評鑑改革作業計畫」",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 32000000,
+    "agency": "衛生福利部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ1NzQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "保證責任嘉義縣東石雜糧生產合作社|1151204",
+    "case_no": "1151204",
+    "title": "115-116年度東石雜糧生產合作社花生韌性強化與產業鏈升級示範計畫(第1期)",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 102675000,
+    "agency": "保證責任嘉義縣東石雜糧生產合作社",
+    "city": "嘉義縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTE5MTA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.955Z"
+  },
+  {
+    "uid": "宜蘭縣政府|1150207620",
+    "case_no": "1150207620",
+    "title": "115年宜蘭縣政府科技競賽暨數位學習推廣活動案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1315650,
+    "agency": "宜蘭縣政府",
+    "city": "宜蘭縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ2NDg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.041Z"
+  },
+  {
+    "uid": "桃園市政府警察局刑事警察大隊|115cicpolice011",
+    "case_no": "115cicpolice011",
+    "title": "115年度「TAPE桃園警政數位證物管理系統建置」勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 6000000,
+    "agency": "桃園市政府警察局刑事警察大隊",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM3MDA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "高雄市那瑪夏區公所|115AA061",
+    "case_no": "115AA061",
+    "title": "115年度水資源作業基金公益支出計畫-115年度那瑪夏區道路改善工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4401604,
+    "agency": "高雄市那瑪夏區公所",
+    "city": "高雄市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM1MTE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "臺中市立龍井國民中學|115-06",
+    "case_no": "115-06",
+    "title": "115年度充實設施設備-IP多媒體校園資訊發布系統建置",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2500000,
+    "agency": "臺中市立龍井國民中學",
+    "city": "臺中市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzNzQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:09.857Z"
+  },
+  {
+    "uid": "新北市立柑園國民中學|GYJH11511",
+    "case_no": "GYJH11511",
+    "title": "115年度紀念館音響設備採購計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 200000,
+    "agency": "新北市立柑園國民中學",
+    "city": "新北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQxNDE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.948Z"
+  },
+  {
+    "uid": "雲林縣口湖鄉成龍國民小學|A11505",
+    "case_no": "A11505",
+    "title": "115年度修整建與新建運動場地及充實體育器材設備計畫-成龍國小操場整建工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 6365151,
+    "agency": "雲林縣口湖鄉成龍國民小學",
+    "city": "雲林縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzNTU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "南投縣信義鄉地利國民小學|115DL001",
+    "case_no": "115DL001",
+    "title": "115年度教育部補助偏遠地區學校及非山非市學校教育設施設備計畫採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 650740,
+    "agency": "南投縣信義鄉地利國民小學",
+    "city": "南投縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4NjA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "國立新竹特殊教育學校|11512C07",
+    "case_no": "11512C07",
+    "title": "115年度第4階段改善無障礙校園環境計畫-校園室外停車場改善工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 901334,
+    "agency": "國立新竹特殊教育學校",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwOTM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.948Z"
+  },
+  {
+    "uid": "連江縣政府|chu0624001",
+    "case_no": "chu0624001",
+    "title": "115年開放水域運動試辦計畫－SUP設備採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 520000,
+    "agency": "連江縣政府",
+    "city": "連江縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMzMDU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.954Z"
+  },
+  {
+    "uid": "新竹縣立竹北實驗高級中等學校|11518",
+    "case_no": "11518",
+    "title": "115學年度赴日本筑波國際科展暨學術交流計畫委託專業廠商服務勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1242000,
+    "agency": "新竹縣立竹北實驗高級中等學校",
+    "city": "新竹縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5MDI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "核能安全委員會輻射偵測中心|1151124",
+    "case_no": "1151124",
+    "title": "116-117年臺灣海域輻射調查計畫-海生物採樣勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 550000,
+    "agency": "核能安全委員會輻射偵測中心",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4NjU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "經濟部水利署臺北水源特定區管理分署|MOEAWRA1160048",
+    "case_no": "MOEAWRA1160048",
+    "title": "116~117年度臺北水源特定區工程生態檢核計畫(1/2)",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3100000,
+    "agency": "經濟部水利署臺北水源特定區管理分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMxOTc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.955Z"
+  },
+  {
+    "uid": "屏東縣政府|B092-1151203-1B",
+    "case_no": "B092-1151203-1B",
+    "title": "116年日本金澤藝文參訪計畫委託服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1218000,
+    "agency": "屏東縣政府",
+    "city": "屏東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM1MDg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "外交部|MOFA115193CX",
+    "case_no": "MOFA115193CX",
+    "title": "116年外交部移轉國家檔案整備計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4083300,
+    "agency": "外交部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMyNDA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.954Z"
+  },
+  {
+    "uid": "臺中市政府衛生局|115D49",
+    "case_no": "115D49",
+    "title": "116年長者健康促進服務新方案研發計畫採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1000000,
+    "agency": "臺中市政府衛生局",
+    "city": "臺中市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0OTQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "高雄市政府青年局|KYB116001",
+    "case_no": "KYB116001",
+    "title": "116年青年創業及職涯輔導整合推動計畫委託專業服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3500000,
+    "agency": "高雄市政府青年局",
+    "city": "高雄市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzMDY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "新北市政府觀光旅遊局|1152215420",
+    "case_no": "1152215420",
+    "title": "116年青春山海線景觀巴士推廣案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 6030000,
+    "agency": "新北市政府觀光旅遊局",
+    "city": "新北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0ODk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.983Z"
+  },
+  {
+    "uid": "臺東縣政府|115600130780",
+    "case_no": "115600130780",
+    "title": "116年南島船跳島航行計畫勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2200000,
+    "agency": "臺東縣政府",
+    "city": "臺東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5NzQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.950Z"
+  },
+  {
+    "uid": "衛生福利部|M1606216",
+    "case_no": "M1606216",
+    "title": "116年度「空中醫療救護轉診後送審核機制計畫」",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 12000000,
+    "agency": "衛生福利部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ1OTY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "原住民族委員會|115131",
+    "case_no": "115131",
+    "title": "116年度「Mataisah．原夢計畫」及「補助原住民自費留學生」申請與核發工作暨「青年百億海外圓夢基金計畫」專案管理勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3157313,
+    "agency": "原住民族委員會",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwNDc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.950Z"
+  },
+  {
+    "uid": "經濟部水利署第二河川分署|B116039",
+    "case_no": "B116039",
+    "title": "116年度中央管河川區域妨礙通洪植物疏伐計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 9800000,
+    "agency": "經濟部水利署第二河川分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzOTQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "經濟部水利署|MOEAWRA1160296",
+    "case_no": "MOEAWRA1160296",
+    "title": "116年度水利署超融合共享平台管理計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 9250000,
+    "agency": "經濟部水利署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5NDQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.950Z"
+  },
+  {
+    "uid": "宜蘭縣政府|AGSL115056",
+    "case_no": "AGSL115056",
+    "title": "116年度台九省道景觀植栽改善及武荖坑風景區環境教育計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 6400000,
+    "agency": "宜蘭縣政府",
+    "city": "宜蘭縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ2Mzc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.944Z"
+  },
+  {
+    "uid": "宜蘭縣政府|AGSL115055",
+    "case_no": "AGSL115055",
+    "title": "116年度武荖坑風景區植栽綠美化及環境教育計畫委託企劃",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3900000,
+    "agency": "宜蘭縣政府",
+    "city": "宜蘭縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ2MDE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "法務部矯正署嘉義監獄|115-12-07-02",
+    "case_no": "115-12-07-02",
+    "title": "116年度舍房掌上型HD數位電視收視線路汰換採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1043910,
+    "agency": "法務部矯正署嘉義監獄",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTgyMTc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.043Z"
+  },
+  {
+    "uid": "金門縣環境保護局|kepb116-04",
+    "case_no": "kepb116-04",
+    "title": "116年度金門縣移動污染源稽查管制計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 8800000,
+    "agency": "金門縣環境保護局",
+    "city": "金門縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM0OTk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "澎湖縣政府環境保護局|EP116010",
+    "case_no": "EP116010",
+    "title": "116年度美質環境推動暨環境整頓及防疫管理計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 5000001,
+    "agency": "澎湖縣政府環境保護局",
+    "city": "澎湖縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4NzA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "桃園市政府工務局|1150268516",
+    "case_no": "1150268516",
+    "title": "116年度桃園市垃圾焚化廠水洗飛灰委託再利用計畫(開口契約)",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 132000000,
+    "agency": "桃園市政府工務局",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyNDg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "經濟部水利署第七河川分署|M116031",
+    "case_no": "M116031",
+    "title": "116年度荖濃溪里嶺大橋上游河段疏濬工程兼供土石採售分離計畫(開口合約)--支出(工程標)",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 86423258,
+    "agency": "經濟部水利署第七河川分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM3NzE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "經濟部水利署第六河川分署|A116026",
+    "case_no": "A116026",
+    "title": "116年度高雄市海堤漂流物(含廢棄物)清理計畫(開口契約)",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 7000000,
+    "agency": "經濟部水利署第六河川分署",
+    "city": "高雄市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTc3NzM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "南投縣風景區管理所|115240217E",
+    "case_no": "115240217E",
+    "title": "116年度清境高空觀景步道電子票務暨行銷管理委託服務案",
+    "publish_date": "2026-12-07",
+    "deadline": "2026-12-04",
+    "budget": 800000,
+    "agency": "南投縣風景區管理所",
+    "city": "南投縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyMDk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.853Z"
+  },
+  {
+    "uid": "財團法人中華民國對外貿易發展協會|2026C1001826",
+    "case_no": "2026C1001826",
+    "title": "116年度提升臺灣產業國際形象計畫「德國紐倫堡嵌入式電子與工業電腦應用展（Embedded World 2027）台灣精品館設計與裝潢施工」招標案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4300000,
+    "agency": "財團法人中華民國對外貿易發展協會",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQxMTU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.948Z"
+  },
+  {
+    "uid": "臺北市政府文化局|116A064",
+    "case_no": "116A064",
+    "title": "116年度渭水驛站推廣活動",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2100000,
+    "agency": "臺北市政府文化局",
+    "city": "臺北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5MjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.983Z"
+  },
+  {
+    "uid": "臺北市政府文化局|116A063",
+    "case_no": "116A063",
+    "title": "116年度華文與國際文化交流暨文創產業推廣行銷委託服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4801381,
+    "agency": "臺北市政府文化局",
+    "city": "臺北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyNjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.983Z"
+  },
+  {
+    "uid": "農業部農村發展及水土保持署花蓮分署|116-64-01-001",
+    "case_no": "116-64-01-001",
+    "title": "116年度集水區調適治理計畫－荖溪及大不岸溪",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4800000,
+    "agency": "農業部農村發展及水土保持署花蓮分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyMzk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "經濟部水利署第十河川分署|Wra11601",
+    "case_no": "Wra11601",
+    "title": "116年度資通安全及電腦軟硬體維護計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3000000,
+    "agency": "經濟部水利署第十河川分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDI0ODc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.957Z"
+  },
+  {
+    "uid": "嘉義縣政府|115YL530",
+    "case_no": "115YL530",
+    "title": "116年度嘉義縣人行環境及景觀建置工程委託製作計畫書、勘測規劃、設計及監造開口合約",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 9000000,
+    "agency": "嘉義縣政府",
+    "city": "嘉義縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNzUzNjk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "嘉義縣政府|115HL606",
+    "case_no": "115HL606",
+    "title": "116年度嘉義縣大林如親公共托嬰中心委託營運計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 13000000,
+    "agency": "嘉義縣政府",
+    "city": "嘉義縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDAyNzQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "彰化縣政府|116-075-053-344",
+    "case_no": "116-075-053-344",
+    "title": "116年度彰化縣托嬰中心訪視輔導暨評鑑計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4210000,
+    "agency": "彰化縣政府",
+    "city": "彰化縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzMzQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "彰化縣政府|116-094-025-344",
+    "case_no": "116-094-025-344",
+    "title": "116年度彰化縣更生暨藥癮者穩定就業輔導服務計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1820226,
+    "agency": "彰化縣政府",
+    "city": "彰化縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM2NzQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "臺東縣政府|115810630724",
+    "case_no": "115810630724",
+    "title": "116年度臺東縣原住民族地區簡易自來水系統營運計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 13000000,
+    "agency": "臺東縣政府",
+    "city": "臺東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDA3Mzk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "臺南市政府|115C0014",
+    "case_no": "115C0014",
+    "title": "116年度臺南市政府有線電視業務推廣及禮賓接送公務車租賃案",
+    "publish_date": "2026-12-07",
+    "deadline": "2026-11-26",
+    "budget": 720000,
+    "agency": "臺南市政府",
+    "city": "臺南市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM1NjU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.984Z"
+  },
+  {
+    "uid": "勞動部|03-11601033",
+    "case_no": "03-11601033",
+    "title": "116年度輔導事業單位辦理哺(集)乳室與托兒服務計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 10949271,
+    "agency": "勞動部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDAyMzI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.949Z"
+  },
+  {
+    "uid": "經濟部水利署第八河川分署|116-W-08010-01-001",
+    "case_no": "116-W-08010-01-001",
+    "title": "116年度遠端監管系統及監管中心維護計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4200000,
+    "agency": "經濟部水利署第八河川分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzODg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "澎湖縣政府環境保護局|EP116009",
+    "case_no": "EP116009",
+    "title": "116年度澎湖縣垃圾轉運至臺灣本島處理計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 54675000,
+    "agency": "澎湖縣政府環境保護局",
+    "city": "澎湖縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM2MzA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "澎湖縣政府環境保護局|EP116004",
+    "case_no": "EP116004",
+    "title": "116年度澎湖縣營建工程污染防制計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4200000,
+    "agency": "澎湖縣政府環境保護局",
+    "city": "澎湖縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM1MTg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "桃園市政府環境保護局|1150101046",
+    "case_no": "1150101046",
+    "title": "116年度環保行政園區景觀環境美化暨養護減碳計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1400000,
+    "agency": "桃園市政府環境保護局",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwODA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.949Z"
+  },
+  {
+    "uid": "經濟部水利署第二河川分署|B116012",
+    "case_no": "B116012",
+    "title": "116年度轄管河川管理工作檢測作業計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1000000,
+    "agency": "經濟部水利署第二河川分署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0NDc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "臺中市政府勞工局|1151207-1",
+    "case_no": "1151207-1",
+    "title": "116年度職業輔導評量服務計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2473610,
+    "agency": "臺中市政府勞工局",
+    "city": "臺中市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwOTE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.949Z"
+  },
+  {
+    "uid": "內政部消防署|Q116-018",
+    "case_no": "Q116-018",
+    "title": "116年建構消防人員工作安全衛生作業中程計畫專案團隊委託勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 11300000,
+    "agency": "內政部消防署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4ODg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "桃園市政府青年事務局|TYY-115-C046",
+    "case_no": "TYY-115-C046",
+    "title": "116年桃園市青年數位人才培力職場銜接計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 5000000,
+    "agency": "桃園市政府青年事務局",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTI1ODA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.043Z"
+  },
+  {
+    "uid": "環境部資源循環署|116CB002",
+    "case_no": "116CB002",
+    "title": "116年國內關鍵金屬循環產業鏈結與政策評估計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 18000000,
+    "agency": "環境部資源循環署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTA4MzM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.956Z"
+  },
+  {
+    "uid": "基隆市政府|IDS_116_02",
+    "case_no": "IDS_116_02",
+    "title": "116年產業實習銜接計畫勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2000000,
+    "agency": "基隆市政府",
+    "city": "基隆市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTk3ODE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.957Z"
+  },
+  {
+    "uid": "高雄市政府都市發展局|S116008",
+    "case_no": "S116008",
+    "title": "116年都市計畫公告案件書圖建檔及維護案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1260000,
+    "agency": "高雄市政府都市發展局",
+    "city": "高雄市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM1NjM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "臺北市就業服務處|11609",
+    "case_no": "11609",
+    "title": "116年就業博覽會主題講座暨職涯探索行銷企劃委託專業服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2000000,
+    "agency": "臺北市就業服務處",
+    "city": "臺北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwMzE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.853Z"
+  },
+  {
+    "uid": "臺北市勞動力重建運用處|T116010",
+    "case_no": "T116010",
+    "title": "116年提升義務機關(構)足額進用身心障礙者實施計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1294890,
+    "agency": "臺北市勞動力重建運用處",
+    "city": "臺北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDMxODA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.957Z"
+  },
+  {
+    "uid": "雲林縣環境保護局|116-009",
+    "case_no": "116-009",
+    "title": "116年雲林縣精進空品感測器物聯網發展計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 14400000,
+    "agency": "雲林縣環境保護局",
+    "city": "雲林縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTg2Njc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "雲林縣環境保護局|116-011",
+    "case_no": "116-011",
+    "title": "116年雲林縣營建工程污染管制及查核作業計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 13000000,
+    "agency": "雲林縣環境保護局",
+    "city": "雲林縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTkwNjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "新竹市環境保護局|11503135",
+    "case_no": "11503135",
+    "title": "116年新竹市海洋環境整體管理及維護計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 9335000,
+    "agency": "新竹市環境保護局",
+    "city": "新竹市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM0MTQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "新竹市環境保護局|11501134",
+    "case_no": "11501134",
+    "title": "116年新竹市環評業務管理及地方環境保護計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4100000,
+    "agency": "新竹市環境保護局",
+    "city": "新竹市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyODU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.947Z"
+  },
+  {
+    "uid": "新竹市環境保護局|11501136",
+    "case_no": "11501136",
+    "title": "116年新竹市環境教育推動計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 6440000,
+    "agency": "新竹市環境保護局",
+    "city": "新竹市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0Mzc=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "嘉義市政府|115361",
+    "case_no": "115361",
+    "title": "116年嘉義市特色美食及伴手禮產業推動行銷計畫勞務委託專業服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2000000,
+    "agency": "嘉義市政府",
+    "city": "嘉義市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwMDQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.853Z"
+  },
+  {
+    "uid": "臺中市政府水利局|11511230270",
+    "case_no": "11511230270",
+    "title": "116年臺中市政府水利局推動文書檔案數位化計畫勞務採購",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1211655,
+    "agency": "臺中市政府水利局",
+    "city": "臺中市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5Mzg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心|1151125",
+    "case_no": "1151125",
+    "title": "116年數位網路創意行銷班數位印刷機教學實習設備採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 523000,
+    "agency": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMyMzM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "環境部資源循環署|116CB007",
+    "case_no": "116CB007",
+    "title": "116年關鍵銅資源整體循環產業鏈結與再生技術輔導專案計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 18000000,
+    "agency": "環境部資源循環署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwODM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.949Z"
+  },
+  {
+    "uid": "交通部觀光署|115112411",
+    "case_no": "115112411",
+    "title": "2027小三通旅遊行銷暨路演活動整合推廣案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3639116,
+    "agency": "交通部觀光署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzNzE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.983Z"
+  },
+  {
+    "uid": "臺東縣政府|115720230781",
+    "case_no": "115720230781",
+    "title": "2027臺東縣遊憩據點環境清潔與植栽維護計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 5000000,
+    "agency": "臺東縣政府",
+    "city": "臺東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwNzE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.949Z"
+  },
+  {
+    "uid": "臺南市政府文化局|TC115C202",
+    "case_no": "TC115C202",
+    "title": "2027臺南新藝獎教育推廣活動規畫執行",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 700000,
+    "agency": "臺南市政府文化局",
+    "city": "臺南市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ2MDU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.982Z"
+  },
+  {
+    "uid": "臺北市政府文化局|116A059",
+    "case_no": "116A059",
+    "title": "士林官邸正館116年度開館定點維護推廣服務勞務委託",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 5395494,
+    "agency": "臺北市政府文化局",
+    "city": "臺北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM1NTM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.984Z"
+  },
+  {
+    "uid": "經濟部產業發展署|116121716",
+    "case_no": "116121716",
+    "title": "工廠轉型與跨域提升推動計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 89111000,
+    "agency": "經濟部產業發展署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNDU3NDY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.956Z"
+  },
+  {
+    "uid": "國際土地政策研究訓練中心|115LB-0007",
+    "case_no": "115LB-0007",
+    "title": "中心簡介影片製作委託勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1000000,
+    "agency": "國際土地政策研究訓練中心",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyNTY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:12.547Z"
+  },
+  {
+    "uid": "臺東縣政府|115302610551",
+    "case_no": "115302610551",
+    "title": "介達國小--115年度偏遠地區學校及非山非市學校（原住民學校）設施設備計畫校舍整修改善工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1788771,
+    "agency": "臺東縣政府",
+    "city": "臺東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5ODU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.950Z"
+  },
+  {
+    "uid": "雲林縣元長鄉元長國民小學|A1151207",
+    "case_no": "A1151207",
+    "title": "元長國小辦理教育部補助「115年度修整建與新建運動場地及充實體育器材設備計畫」",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1812040,
+    "agency": "雲林縣元長鄉元長國民小學",
+    "city": "雲林縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM2NjA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "文化部|11511267",
+    "case_no": "11511267",
+    "title": "文化部116-117年度「文學創作獎勵成果媒合推廣及國際駐村成果分享會」藝文採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2300000,
+    "agency": "文化部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM2OTg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.984Z"
+  },
+  {
+    "uid": "外交部|MOFA155225CE",
+    "case_no": "MOFA155225CE",
+    "title": "台歐經濟安全暨地緣政治情勢研析及倡議計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 15000000,
+    "agency": "外交部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDMwOTU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "花蓮縣玉里鎮公所|1151125A-3",
+    "case_no": "1151125A-3",
+    "title": "玉里鎮中山路圓環節點環境改善計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1016828,
+    "agency": "花蓮縣玉里鎮公所",
+    "city": "花蓮縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM1NTE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "立法院|1150800223",
+    "case_no": "1150800223",
+    "title": "立法院116年數位頭端系統維護案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2910000,
+    "agency": "立法院",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4MjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "臺北大眾捷運股份有限公司|B15A04691",
+    "case_no": "B15A04691",
+    "title": "行政大樓4樓數位發展處辦公空間調整工作",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 437220,
+    "agency": "臺北大眾捷運股份有限公司",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQxNTk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.041Z"
+  },
+  {
+    "uid": "宜蘭縣政府|CNSL115034",
+    "case_no": "CNSL115034",
+    "title": "宜蘭縣115年度原有住宅無障礙設施補助委託辦理推廣宣導評估案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1210000,
+    "agency": "宜蘭縣政府",
+    "city": "宜蘭縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4NDA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:13.983Z"
+  },
+  {
+    "uid": "花蓮縣文化局|CU1151112-2",
+    "case_no": "CU1151112-2",
+    "title": "花蓮文化圜區演藝堂再造計畫-劇場設備採購",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 71545295,
+    "agency": "花蓮縣文化局",
+    "city": "花蓮縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzODc5MjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.957Z"
+  },
+  {
+    "uid": "屏東縣政府|E1151204-1",
+    "case_no": "E1151204-1",
+    "title": "青年好政 Let’s Talk —社會韌性暨青年公共參與培力計畫勞務委託案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1500000,
+    "agency": "屏東縣政府",
+    "city": "屏東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMzOTE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.953Z"
+  },
+  {
+    "uid": "高雄市政府水利局|B1151162",
+    "case_no": "B1151162",
+    "title": "青埔溝水環境計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 41165000,
+    "agency": "高雄市政府水利局",
+    "city": "高雄市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MDM1NTY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.956Z"
+  },
+  {
+    "uid": "南投縣政府社會及勞動局|115-1005-020E",
+    "case_no": "115-1005-020E",
+    "title": "南投縣116年度駐南投地方法院家事事件服務中心暨親子非訟訪查與後追計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2670000,
+    "agency": "南投縣政府社會及勞動局",
+    "city": "南投縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQyMTk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.948Z"
+  },
+  {
+    "uid": "南投縣政府社會及勞動局|115-1005-017E",
+    "case_no": "115-1005-017E",
+    "title": "南投縣兒童及少年保護個案家庭處遇服務方案與兒少保護家庭處遇充權計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3628571,
+    "agency": "南投縣政府社會及勞動局",
+    "city": "南投縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM3MjA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "屏東縣恆春鎮公所|D-261101",
+    "case_no": "D-261101",
+    "title": "屏東縣恆春鎮116年度數位監視系統租賃案（含養護管理)（開口契約）",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2000000,
+    "agency": "屏東縣恆春鎮公所",
+    "city": "屏東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQzMDk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.041Z"
+  },
+  {
+    "uid": "屏東縣琉球鄉公所|115000037",
+    "case_no": "115000037",
+    "title": "屏東縣琉球鄉丹娜絲颱風災後巨大破碎廠暨副資材暫存廠粉碎機改善計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 6302250,
+    "agency": "屏東縣琉球鄉公所",
+    "city": "屏東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0NDg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "新竹市政府|115A159",
+    "case_no": "115A159",
+    "title": "柯子湖溪綠軸營造-新竹市東區關埔、關東、新莊公園綠化改善計畫工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 11182466,
+    "agency": "新竹市政府",
+    "city": "新竹市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0NjY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "環境部化學物質管理署|116DA002",
+    "case_no": "116DA002",
+    "title": "毒性及關注化學物質數位化圖資與申報管理應用計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 18500000,
+    "agency": "環境部化學物質管理署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQxMzE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.041Z"
+  },
+  {
+    "uid": "桃園市政府社會局|1151207I-1",
+    "case_no": "1151207I-1",
+    "title": "桃園市政府社會局116年度社會福利政策整合媒體行銷委託案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1450000,
+    "agency": "桃園市政府社會局",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM3ODU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:09.858Z"
+  },
+  {
+    "uid": "桃園市政府文化局|1150792",
+    "case_no": "1150792",
+    "title": "航空城城市暨人文變遷紀錄片第4期拍攝計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3900000,
+    "agency": "桃園市政府文化局",
+    "city": "桃園市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQxMzI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:12.558Z"
+  },
+  {
+    "uid": "臺北大眾捷運股份有限公司|C15A03505",
+    "case_no": "C15A03505",
+    "title": "逃生體驗營隧道口數位顯示設備(LED牆)優化租賃採購",
+    "publish_date": "2026-12-07",
+    "deadline": "2026-11-19",
+    "budget": 1920000,
+    "agency": "臺北大眾捷運股份有限公司",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMzMDI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "國營臺灣鐵路股份有限公司|L0515P2025W",
+    "case_no": "L0515P2025W",
+    "title": "高雄機廠潮州基地二期工程建設計畫-CL121-1標潮州機廠二期主體工程(二)",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2650316691,
+    "agency": "國營臺灣鐵路股份有限公司",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM2MjY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "南投縣國姓鄉公所|115003020-1",
+    "case_no": "115003020-1",
+    "title": "國姓鄉立圖書館空間改造計畫-室內裝修規劃設計監造案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 300000,
+    "agency": "南投縣國姓鄉公所",
+    "city": "南投縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0NDk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "國家太空中心|TASA-S-1160006",
+    "case_no": "TASA-S-1160006",
+    "title": "國家發射場域聯外道路拓寬整體計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2500000,
+    "agency": "國家太空中心",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQxODE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.948Z"
+  },
+  {
+    "uid": "國家圖書館|115-B-050",
+    "case_no": "115-B-050",
+    "title": "國家圖書館多媒體創意實驗中心人流計數暨公告系統建置案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 400000,
+    "agency": "國家圖書館",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5NzY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:09.858Z"
+  },
+  {
+    "uid": "國營臺灣鐵路股份有限公司|L0514P1031S",
+    "case_no": "L0514P1031S",
+    "title": "基礎設施建設重置第1期計畫_宜蘭線瑞芳站雨棚重置工程(第一月台A標)",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 26518671,
+    "agency": "國營臺灣鐵路股份有限公司",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4NzU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "國營臺灣鐵路股份有限公司|L0515P1059W",
+    "case_no": "L0515P1059W",
+    "title": "基礎設施建設重置第1期計畫-萬華至南港站間隧道電力系統設備重置工程",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 38437328,
+    "agency": "國營臺灣鐵路股份有限公司",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4OTQ=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.951Z"
+  },
+  {
+    "uid": "經濟部產業發展署|116121702",
+    "case_no": "116121702",
+    "title": "產業智慧化節電暨能效提升計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 29000000,
+    "agency": "經濟部產業發展署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNTg3OTY=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.950Z"
+  },
+  {
+    "uid": "嶺東科技大學|115-7729",
+    "case_no": "115-7729",
+    "title": "單相數位式計費電表等改善節能措施設備一批",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 4037000,
+    "agency": "嶺東科技大學",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM4Nzg=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "教育部|1154103764",
+    "case_no": "1154103764",
+    "title": "韌性防災校園暨防災教育政策推動計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 7000000,
+    "agency": "教育部",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0MDA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "新北市政府衛生局|116003",
+    "case_no": "116003",
+    "title": "新北市政府衛生局數位X光巡迴車放射師人力及影像判讀服務",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1100000,
+    "agency": "新北市政府衛生局",
+    "city": "新北市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQxMTE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.041Z"
+  },
+  {
+    "uid": "新竹縣尖石鄉新光國民小學|HK1151118-1",
+    "case_no": "HK1151118-1",
+    "title": "新光國小115年度所屬國民中小學教職員宿舍改善計畫財物採購",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 3404000,
+    "agency": "新竹縣尖石鄉新光國民小學",
+    "city": "新竹縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ1MTM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "新竹縣政府|1153828854",
+    "case_no": "1153828854",
+    "title": "新竹縣116年度新住民人身安全保護計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1651000,
+    "agency": "新竹縣政府",
+    "city": "新竹縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0NTA=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "嘉義縣政府|115KA575",
+    "case_no": "115KA575",
+    "title": "嘉義縣政府檔案清查及屆期檔案銷毀作業委外承攬計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1829000,
+    "agency": "嘉義縣政府",
+    "city": "嘉義縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM2MjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.952Z"
+  },
+  {
+    "uid": "嘉義縣政府|115FH648",
+    "case_no": "115FH648",
+    "title": "嘉義縣新港都市計畫自然史教育館整建工程用地都市計畫個案變更委託技術服務案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2500000,
+    "agency": "嘉義縣政府",
+    "city": "嘉義縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTM5NjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.950Z"
+  },
+  {
+    "uid": "農業部桃園區農業改良場|1151108-Y",
+    "case_no": "1151108-Y",
+    "title": "實際從農者計畫勞務委外",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 875000,
+    "agency": "農業部桃園區農業改良場",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ2Mjk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.945Z"
+  },
+  {
+    "uid": "臺中市政府交通局|11512043878",
+    "case_no": "11512043878",
+    "title": "臺中市116年度交通控制設備升級計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 27600000,
+    "agency": "臺中市政府交通局",
+    "city": "臺中市",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMzMTU=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.954Z"
+  },
+  {
+    "uid": "臺東縣政府|115403130783",
+    "case_no": "115403130783",
+    "title": "臺東縣消防局--116年度「強韌臺灣大規模風災震災整備與協作計畫」委託專業服務勞務採購案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 7974000,
+    "agency": "臺東縣政府",
+    "city": "臺東縣",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQ0NzE=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.946Z"
+  },
+  {
+    "uid": "經濟部產業發展署|116121406",
+    "case_no": "116121406",
+    "title": "製造業供應鏈智慧應用推動計畫",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 34754000,
+    "agency": "經濟部產業發展署",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzNjIyNzk=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.948Z"
+  },
+  {
+    "uid": "高雄榮民總醫院|LP16011",
+    "case_no": "LP16011",
+    "title": "數位攝影腦波監測儀1式",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 2700000,
+    "agency": "高雄榮民總醫院",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwNTM=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "臺北榮民總醫院玉里分院|TT11510233",
+    "case_no": "TT11510233",
+    "title": "數位X光影像板及超音波線型探頭二項設備購置案",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 1780000,
+    "agency": "臺北榮民總醫院玉里分院",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTMzMjI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:11.042Z"
+  },
+  {
+    "uid": "台灣電力股份有限公司|0101506034",
+    "case_no": "0101506034",
+    "title": "離岸風力發電第一期計畫營運險",
+    "publish_date": "2026-12-07",
+    "deadline": null,
+    "budget": 151000000,
+    "agency": "台灣電力股份有限公司",
+    "city": "中央／其他",
+    "winner": "未公告",
+    "award_date": null,
+    "status": "招標公告",
+    "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTQwOTI=",
+    "source_name": "政府電子採購網",
+    "updated_at": "2026-12-06T20:27:16.949Z"
   }
 ]

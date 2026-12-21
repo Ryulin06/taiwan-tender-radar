@@ -1,10 +1,10 @@
 {
   "status": "partial",
-  "started_at": "2026-12-20T21:32:56.290Z",
-  "finished_at": "2026-12-20T21:33:26.461Z",
+  "started_at": "2026-12-21T05:31:32.402Z",
+  "finished_at": "2026-12-21T05:33:23.224Z",
   "count": 7268,
   "added": 0,
-  "message": "歷史 2024-01 媒體: ETIMEDOUT\n歷史 2024-01 社群: ETIMEDOUT\n歷史 2024-01 影片: ETIMEDOUT\n歷史 2024-01 拍攝: ETIMEDOUT\n歷史 2024-01 FB: ETIMEDOUT\n歷史 2024-01 推廣: ETIMEDOUT\n歷史 2024-01 宣傳: ETIMEDOUT\n歷史 2024-01 活動案: ETIMEDOUT\n歷史 2024-01 行銷: ETIMEDOUT\n歷史 2024-01 計畫: ETIMEDOUT",
+  "message": "歷史 2024-01 數位: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 社群: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 影片: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 拍攝: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 FB: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 推廣: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 活動案: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 宣傳: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 計畫: 來源暫時忙碌（HTTP 500）\n歷史 2024-01 行銷: 來源暫時忙碌（HTTP 500）",
   "source": "政府電子採購網 + 台灣採購公報網",
   "backfill": {
     "version": 1,
@@ -14,6 +14,6 @@
     "done": false,
     "last_failed_month": "2024-01",
     "last_error": "2024-01 有 11/11 個關鍵字查詢失敗",
-    "updated_at": "2026-12-20T21:33:26.460Z"
+    "updated_at": "2026-12-21T05:33:23.223Z"
   }
 }
